@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demos and projects | Axiom Retail</title><meta name="description" content="Try interactive demos: supplier invoice to Xero, low-stock reorder planner, Google review replies, rosters, the AXIOM-01 offline assistant and Vision live store counts."><link rel="canonical" href="https://axiomretail.co.nz/demos.html"><meta name="theme-color" content="#05080E"><meta property="og:type" content="website"><meta property="og:site_name" content="Axiom Retail"><meta property="og:title" content="Demos and projects | Axiom Retail"><meta property="og:description" content="Try interactive demos: supplier invoice to Xero, low-stock reorder planner, Google review replies, rosters, the AXIOM-01 offline assistant and Vision live store counts."><meta property="og:url" content="https://axiomretail.co.nz/demos.html"><meta property="og:image" content="https://axiomretail.co.nz/og-image.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05080E}
+.hud{position:relative;background:linear-gradient(165deg,rgba(18,28,42,.82),rgba(12,19,30,.62)) !important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}.glassy{}
+.grad{background:linear-gradient(100deg,#5FE1FF 0%,#9B7BFF 55%,#FF9A5C 100%);-webkit-background-clip:text;background-clip:text;color:transparent}.hud::before,.hud::after{content:'';position:absolute;width:14px;height:14px;border-color:#5FE1FF;opacity:.75;pointer-events:none}.hud::before{top:-1px;left:-1px;border-top:2px solid;border-left:2px solid}.hud::after{bottom:-1px;right:-1px;border-bottom:2px solid;border-right:2px solid}
+.grid-bg{background-image:linear-gradient(rgba(95,225,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(95,225,255,.05) 1px,transparent 1px);background-size:48px 48px}
+@keyframes glowpulse{0%,100%{box-shadow:0 0 0 0 rgba(255,138,76,.0)}50%{box-shadow:0 0 24px 2px rgba(255,154,92,.35)}}
+.cta{animation:glowpulse 3.2s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.cta{animation:none}}
+a{color:#FF9A5C}a:hover{color:#FFC59E}
+h1,h2,h3{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+.tab{position:relative}.tab::after{content:'';position:absolute;left:4px;right:4px;bottom:6px;height:2px;background:linear-gradient(90deg,#5FE1FF,#9B7BFF);transform:scaleX(0);transform-origin:left;transition:transform .25s ease;box-shadow:0 0 8px #5FE1FF}.tab:hover::after,.tab:focus-visible::after{transform:scaleX(1)}.tab:hover{color:#5FE1FF !important}
+.tile{transition:translate .25s ease,box-shadow .25s ease;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(95,225,255,.10),transparent 60%),linear-gradient(165deg,rgba(18,28,42,.82),rgba(12,19,30,.62)) !important}.tile:hover{translate:0 -4px;box-shadow:0 0 0 1px rgba(95,225,255,.25),0 14px 40px -14px rgba(95,225,255,.45)}
+.js-reveal .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.js-reveal .tile.reveal{transition:opacity .6s ease,transform .6s ease,translate .25s ease,box-shadow .25s ease}.js-reveal .reveal.in{opacity:1;transform:none}
+input,select,textarea{background:#0C131E !important;color:#EEF4FA !important;border-color:#2A3A4E !important}input:focus,select:focus,textarea:focus{outline:2px solid #5FE1FF;outline-offset:1px}option{background:#0C131E;color:#EEF4FA}
+details summary:hover{color:#5FE1FF}
+@media (prefers-reduced-motion: reduce){.tile,.tab::after{transition:none}}
+@media (max-width: 640px){h1{font-size:34px !important}h2{font-size:26px !important}section{padding-top:40px !important;padding-bottom:40px !important}}
+
+.pill{border:1px solid #2A3A4E;background:transparent;color:#B4C0CE;padding:10px 14px;border-radius:999px;font:600 14px 'Plus Jakarta Sans',sans-serif;min-height:44px;cursor:pointer}
+.pill[aria-pressed="true"]{border-color:#5FE1FF;color:#05080E;background:#5FE1FF;box-shadow:0 0 14px rgba(95,225,255,.45)}
+.btn{background:#FF9A5C;color:#05080E;border:0;padding:12px 18px;border-radius:8px;font:600 15px 'Plus Jakarta Sans',sans-serif;min-height:44px;cursor:pointer}
+.btn2{background:transparent;color:#EEF4FA;border:1px solid #2A3A4E;padding:12px 18px;border-radius:8px;font:600 15px 'Plus Jakarta Sans',sans-serif;min-height:44px;cursor:pointer}
+.btn:disabled,.btn2:disabled{opacity:.45;cursor:not-allowed}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.paper{position:relative;overflow:hidden;background:#EEF4FA;color:#0C131E;border-radius:10px;padding:20px;box-shadow:0 20px 50px -20px rgba(95,225,255,.35)}
+.scanbar{position:absolute;left:0;right:0;height:46px;top:-46px;background:linear-gradient(180deg,transparent,rgba(95,225,255,.35),transparent);animation:scanInv 1.4s linear infinite;pointer-events:none}
+@keyframes scanInv{to{top:100%}}
+.livedot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#5FE1FF;box-shadow:0 0 10px #5FE1FF;animation:ldot 1.6s ease-in-out infinite;vertical-align:middle}
+@keyframes ldot{50%{opacity:.25}}
+.bar{height:8px;border-radius:999px;background:#121C2A;overflow:hidden}.bar>span{display:block;height:100%;border-radius:999px;transition:width .5s ease}
+.stk .sth{font:700 11px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#8A98AB;padding:10px 12px;border-bottom:1px solid #1C2836}
+.stk .str{padding:12px;border-bottom:1px solid #1C2836;font-size:14px}
+.stk .str.flag{background:rgba(255,154,92,.06)}
+input[type=range]{accent-color:#5FE1FF;width:100%;min-height:44px}
+
+.cell{min-height:44px;border-radius:8px;border:1px solid #1C2836;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.04em;cursor:pointer;padding:4px 2px;line-height:1.2}
+.cell:focus-visible,.pill:focus-visible,.btn:focus-visible,.btn2:focus-visible{outline:2px solid #5FE1FF;outline-offset:2px}
+.gcard{background:#EEF4FA;color:#0C131E;border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:8px}
+textarea.reply{width:100%;min-height:120px;box-sizing:border-box;border:1px solid #2A3A4E;border-radius:10px;padding:12px;font:15px/1.5 'Plus Jakarta Sans',sans-serif;resize:vertical}
+.caret::after{content:"▍";color:#5FE1FF;animation:ldot 1s steps(1) infinite}
+
+.axwrap{position:relative;border-radius:14px;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#101b33 0%,#05080E 75%);border:1px solid #1C2836}
+.axwrap canvas,.vwrap canvas{display:block;width:100%}
+.hudtxt{position:absolute;font:700 10px 'JetBrains Mono',monospace;letter-spacing:.14em;color:#8A98AB;line-height:1.9;pointer-events:none}
+.hudtxt b{color:#EEF4FA;font-weight:700}
+.chat{height:300px;overflow-y:auto;display:flex;flex-direction:column;gap:10px;padding:14px;background:#05080E;border:1px solid #1C2836;border-radius:12px}
+.msg{max-width:88%;padding:10px 12px;border-radius:12px;font-size:14px;line-height:1.5;white-space:pre-wrap}
+.chip2{border:1px solid #2A3A4E;background:transparent;color:#B4C0CE;padding:8px 12px;border-radius:999px;font:600 13px 'Plus Jakarta Sans',sans-serif;min-height:40px;cursor:pointer}
+.chip2:hover{border-color:#5FE1FF;color:#5FE1FF}.chip2:focus-visible{outline:2px solid #5FE1FF;outline-offset:2px}.livedot{margin-right:6px}
+.vwrap{position:relative;border-radius:14px;overflow:hidden;border:1px solid #1C2836;background:#070B12}
+.prompt{border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.swipe{display:none}
+@media (max-width: 640px){#review,#roster{padding:18px !important}.swipe{display:block}}
+@media (max-width: 640px){#invoice > .hud,#stock > .hud{padding:18px !important}.invg{grid-template-columns:minmax(0,1fr) 28px 56px 66px !important;gap:4px !important}.paper{padding:14px}}
+@media (prefers-reduced-motion: reduce){.scanbar{animation:none;display:none}.livedot{animation:none}.bar>span{transition:none}}
+</style>
+</helmet>
+<div ref="{{setRoot}}" style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #EEF4FA; background: #05080E; line-height: 1.5">
+
+<header style="background: #0C131E; border-bottom: 1px solid #1C2836">
+<nav style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="index.html" aria-label="AR.Ai, Axiom Retail, home" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #EEF4FA; min-height: 44px">
+<span style="display: flex; flex-direction: column; line-height: 1.05"><span style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: 0.02em; color: #EEF4FA">AR<span style="color: {{accent}}; text-shadow: 0 0 10px {{accent}}, 0 0 22px {{accent}}">.</span>Ai</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: #8A98AB">Axiom Retail</span></span>
+</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 15px">
+<a href="index.html" class="tab" style="color: #EEF4FA; text-decoration: none; padding: 12px 4px; display: inline-block">Home</a>
+<a href="services.html" class="tab" style="color: #EEF4FA; text-decoration: none; padding: 12px 4px; display: inline-block">Services</a>
+<a href="products.html" class="tab" style="color: #EEF4FA; text-decoration: none; padding: 12px 4px; display: inline-block">Products</a>
+<a href="demos.html" aria-current="page" style="color: #FF9A5C; font-weight: 600; text-decoration: none; padding: 12px 4px; display: inline-block">Demos</a>
+<a href="pilot.html" class="tab" style="color: #EEF4FA; text-decoration: none; padding: 12px 4px; display: inline-block">Pilot</a>
+<a href="trust.html" class="tab" style="color: #EEF4FA; text-decoration: none; padding: 12px 4px; display: inline-block">Trust</a>
+<a href="about.html" class="tab" style="color: #EEF4FA; text-decoration: none; padding: 12px 4px; display: inline-block">About</a>
+<a class="cta" href="contact.html" style="background: {{accent}}; color: #05080E; text-decoration: none; padding: 12px 18px; border-radius: 8px; font-weight: 600; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Book a free audit</a>
+</div>
+</nav>
+</header>
+
+<main>
+<section style="max-width: 1200px; margin: 0 auto; padding: 64px 24px 32px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #5FE1FF">Demos and projects</p>
+<h1 style="margin: 0; font-size: 46px; line-height: 1.1; max-width: 860px">See what you would receive, before you commit to anything.</h1>
+<p style="margin: 0; font-size: 18px; color: #B4C0CE; max-width: 720px">Every demo here is built with sample data, never a real customer's. When founding-client pilots finish, their measured results will be published here with permission.</p>
+</section>
+
+<section id="invoice" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 56px">
+<div class="hud reveal" style="background: #0C131E; border: 1px solid #1C2836; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: flex-end">
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 680px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #FFB27A; background: #2A1A10; padding: 4px 10px; border-radius: 999px">Interactive demo · sample data</span>
+<h2 style="margin: 0; font-size: 30px; line-height: 1.15">Supplier invoice to Xero</h2>
+<p style="margin: 0; font-size: 16px; color: #B4C0CE">Choose a sample invoice and press Process. The automation reads every line, checks the maths, GST and duplicates, then waits for your approval. Try the second and third invoices to see how problems are caught.</p>
+</div>
+<span class="mono" style="font-size: 12px; letter-spacing: 0.12em; color: #5FE1FF"><span class="livedot"></span> INBOX WATCH // {{invPhaseLabel}}</span>
+</div>
+<div role="group" aria-label="Choose a sample invoice" style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{invoices}}" as="iv" hint-placeholder-count="3">
+<button type="button" class="pill" aria-pressed="{{iv.pressed}}" onClick="{{iv.pick}}">{{iv.label}}</button>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+
+<div style="flex: 1 1 360px; min-width: 0">
+<div class="paper" role="figure" aria-label="Sample invoice document">
+<sc-if value="{{invScanning}}" hint-placeholder-val="{{ false }}"><div class="scanbar" aria-hidden="true"></div></sc-if>
+<div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap"><div><strong style="font-size: 18px">{{inv.supplier}}</strong><div style="font-size: 12px; color: #4A5868">Tax invoice · GST No. {{inv.gstNo}}</div></div><div class="mono" style="font-size: 12px; text-align: right; color: #2A3A4E">{{inv.no}}<br>{{inv.date}}</div></div>
+<div role="table" aria-label="Invoice lines" style="margin-top: 16px; font-size: 13px">
+<div role="row" class="invg" style="display: grid; grid-template-columns: minmax(0, 1fr) 44px 72px 84px; gap: 6px; font-weight: 700; padding: 6px 4px; border-bottom: 1px solid #B4C0CE"><span role="columnheader">Item</span><span role="columnheader" style="text-align: right">Qty</span><span role="columnheader" style="text-align: right">Unit</span><span role="columnheader" style="text-align: right">Amount</span></div>
+<sc-for list="{{invLines}}" as="ln" hint-placeholder-count="5">
+<div role="row" class="invg" style="display: grid; grid-template-columns: minmax(0, 1fr) 44px 72px 84px; gap: 6px; padding: 6px 4px; background: {{ln.bg}}; transition: background .3s"><span role="cell">{{ln.mark}} {{ln.name}}</span><span role="cell" style="text-align: right">{{ln.qty}}</span><span role="cell" style="text-align: right">{{ln.unit}}</span><span role="cell" style="text-align: right">{{ln.amount}}</span></div>
+</sc-for>
+</div>
+<div class="mono" style="margin-top: 12px; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; font-size: 13px"><span>Subtotal {{inv.subTxt}}</span><span>GST {{inv.gstTxt}}</span><strong style="font-size: 15px">Total {{inv.totalTxt}}</strong></div>
+</div>
+</div>
+
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{invStages}}" as="st" hint-placeholder-count="5">
+<li class="mono" style="flex: 1 1 90px; font-size: 11px; letter-spacing: 0.08em; text-align: center; padding: 10px 6px; border-radius: 8px; border: {{st.border}}; color: {{st.color}}; background: {{st.bg}}">{{st.label}}</li>
+</sc-for>
+</ol>
+<div style="background: #05080E; border: 1px solid #1C2836; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+<span class="mono" style="font-size: 11px; letter-spacing: 0.14em; color: #8A98AB">EXTRACTED // {{invReadTxt}}</span>
+<sc-for list="{{invChecks}}" as="c" hint-placeholder-count="4">
+<div style="display: flex; gap: 10px; align-items: flex-start"><span class="mono" style="width: 22px; flex: none; color: {{c.color}}; font-weight: 700">{{c.icon}}</span><div style="display: flex; flex-direction: column; min-width: 0"><strong style="font-size: 14px; color: {{c.titleColor}}">{{c.title}}</strong><span style="font-size: 13px; color: #B4C0CE; overflow-wrap: anywhere">{{c.detail}}</span></div></div>
+</sc-for>
+</div>
+<sc-if value="{{invAwaiting}}" hint-placeholder-val="{{ false }}">
+<div style="border: 2px solid {{invAwaitColor}}; border-radius: 10px; padding: 16px; display: flex; flex-direction: column; gap: 12px; background: #0C131E">
+<strong style="font-size: 16px">{{invAwaitTitle}}</strong>
+<span style="font-size: 14px; color: #B4C0CE">{{invAwaitText}}</span>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><button type="button" class="btn" onClick="{{invApprove}}">{{invApproveLabel}}</button><button type="button" class="btn2" onClick="{{invHold}}">{{invHoldLabel}}</button></div>
+</div>
+</sc-if>
+<sc-if value="{{invBillDone}}" hint-placeholder-val="{{ false }}">
+<div style="border: 1px solid #5FE1FF; border-radius: 10px; padding: 16px; background: rgba(95,225,255,.06); display: flex; flex-direction: column; gap: 4px">
+<span class="mono" style="font-size: 11px; letter-spacing: 0.14em; color: #5FE1FF">XERO // DRAFT BILL CREATED (SIMULATION)</span>
+<strong style="font-size: 16px">{{inv.supplier}} · {{inv.totalTxt}} incl. GST</strong>
+<span style="font-size: 13px; color: #B4C0CE">Reference {{inv.no}} · Account 300 Purchases · Due {{inv.due}} · PDF attached</span>
+</div>
+</sc-if>
+<sc-if value="{{invHeldDone}}" hint-placeholder-val="{{ false }}">
+<div style="border: 1px solid #FF9A5C; border-radius: 10px; padding: 16px; background: rgba(255,154,92,.06); display: flex; flex-direction: column; gap: 6px">
+<span class="mono" style="font-size: 11px; letter-spacing: 0.14em; color: #FF9A5C">EMAIL DRAFT // NOT SENT UNTIL YOU PRESS SEND</span>
+<span style="font-size: 13px; color: #B4C0CE">To: accounts at {{inv.supplier}}</span>
+<span style="font-size: 14px; color: #EEF4FA; white-space: pre-line">{{invEmail}}</span>
+</div>
+</sc-if>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><button type="button" class="btn" onClick="{{invRun}}" disabled="{{invRunDisabled}}">{{invRunLabel}}</button><button type="button" class="btn2" onClick="{{invStep}}" disabled="{{invStepDisabled}}">Step</button><button type="button" class="btn2" onClick="{{invReset}}">Reset</button></div>
+<p aria-live="polite" style="margin: 0; font-size: 14px; color: #B4C0CE">{{invStatus}}</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="stock" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 56px">
+<div class="hud reveal" style="background: #0C131E; border: 1px solid #1C2836; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: flex-end">
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 680px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #FFB27A; background: #2A1A10; padding: 4px 10px; border-radius: 999px">Interactive demo · sample data</span>
+<h2 style="margin: 0; font-size: 30px; line-height: 1.15">Low-stock reorder planner</h2>
+<p style="margin: 0; font-size: 16px; color: #B4C0CE">Move the slider to see how stock runs down if nothing is reordered, and change the trading pattern. Every line is checked against its reorder point (expected sales until the next delivery, plus a safety minimum). Then draft the orders, grouped by supplier, for one approval.</p>
+</div>
+<span class="mono" style="font-size: 12px; letter-spacing: 0.12em; color: #5FE1FF"><span class="livedot"></span> 07:00 STOCK CHECK // {{stkDayLabel}}</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end">
+<label style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 14px; font-weight: 600">Simulate the week: {{stkDayLabel}}</span><input type="range" min="0" max="6" step="1" value="{{stkDay}}" onChange="{{stkSetDay}}" aria-valuetext="{{stkDayLabel}}"></label>
+<div role="group" aria-label="Trading pattern" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{stkModes}}" as="m" hint-placeholder-count="3">
+<button type="button" class="pill" aria-pressed="{{m.pressed}}" onClick="{{m.pick}}">{{m.label}}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<sc-for list="{{stkKpis}}" as="k" hint-placeholder-count="4">
+<div style="flex: 1 1 140px; background: #05080E; border: 1px solid #1C2836; border-radius: 10px; padding: 12px 14px"><div class="mono" style="font-size: 11px; letter-spacing: 0.12em; color: #8A98AB">{{k.label}}</div><div style="font-size: 26px; font-weight: 700; color: {{k.color}}">{{k.value}}</div></div>
+</sc-for>
+</div>
+<div style="overflow-x: auto; border: 1px solid #1C2836; border-radius: 10px">
+<div role="table" aria-label="Stock lines" class="stk" style="min-width: 820px">
+<div role="row" class="sth" style="display: grid; grid-template-columns: minmax(150px, 1.6fr) minmax(130px, 1.3fr) 76px 76px 84px 70px 96px 84px; gap: 8px; align-items: center"><span role="columnheader">Product</span><span role="columnheader">Supplier</span><span role="columnheader">On hand</span><span role="columnheader">Sells/day</span><span role="columnheader">Reorder at</span><span role="columnheader">Cover</span><span role="columnheader">Status</span><span role="columnheader">Suggested</span></div>
+<sc-for list="{{stkRows}}" as="r" hint-placeholder-count="8">
+<div role="row" class="str {{r.cls}}" style="display: grid; grid-template-columns: minmax(150px, 1.6fr) minmax(130px, 1.3fr) 76px 76px 84px 70px 96px 84px; gap: 8px; align-items: center"><span role="cell"><strong>{{r.name}}</strong><span class="bar" style="display: block; margin-top: 6px; width: 120px"><span style="width: {{r.barW}}; background: {{r.barC}}"></span></span></span><span role="cell" style="color: #B4C0CE">{{r.supplier}}</span><span role="cell" class="mono">{{r.onHand}}</span><span role="cell" class="mono">{{r.rate}}</span><span role="cell" class="mono">{{r.rop}}</span><span role="cell" class="mono">{{r.cover}}</span><span role="cell"><span class="mono" style="font-size: 11px; font-weight: 700; letter-spacing: 0.1em; padding: 4px 8px; border-radius: 999px; color: {{r.stC}}; border: 1px solid {{r.stC}}">{{r.status}}</span></span><span role="cell" class="mono" style="color: #FFB27A">{{r.suggest}}</span></div>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><button type="button" class="btn" onClick="{{stkGenerate}}" disabled="{{stkGenDisabled}}">Draft orders</button><button type="button" class="btn2" onClick="{{stkReset}}">Reset</button></div>
+<sc-if value="{{stkHasOrders}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<sc-for list="{{stkOrders}}" as="o" hint-placeholder-count="3">
+<div style="flex: 1 1 240px; min-width: 0; border: 1px solid {{o.border}}; border-radius: 10px; padding: 14px; background: #05080E; display: flex; flex-direction: column; gap: 6px">
+<span class="mono" style="font-size: 11px; letter-spacing: 0.12em; color: #5FE1FF">DRAFT ORDER // {{o.state}}</span>
+<strong style="font-size: 16px">{{o.supplier}}</strong>
+<span style="font-size: 13px; color: #B4C0CE; white-space: pre-line">{{o.lines}}</span>
+<span class="mono" style="font-size: 13px">Est. {{o.value}} excl. GST</span>
+</div>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center"><button type="button" class="btn" onClick="{{stkApprove}}" disabled="{{stkApproveDisabled}}">{{stkApproveLabel}}</button><span style="font-size: 13px; color: #8A98AB">Nothing is sent to a supplier without your approval.</span></div>
+</sc-if>
+<p aria-live="polite" style="margin: 0; font-size: 14px; color: #B4C0CE">{{stkStatus}}</p>
+</div>
+</section>
+
+<section id="more" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 64px; display: flex; flex-direction: column; gap: 32px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 8px"><h2 style="margin: 0; font-size: 32px">More automations</h2><p style="margin: 0; font-size: 16px; color: #B4C0CE">Two more everyday jobs, ready to try. All names, reviews and figures are sample data.</p></div>
+
+<div id="review" class="hud reveal" style="background: #0C131E; border: 1px solid #1C2836; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: flex-end">
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 680px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #FFB27A; background: #2A1A10; padding: 4px 10px; border-radius: 999px">Interactive demo · sample data</span>
+<h2 style="margin: 0; font-size: 30px; line-height: 1.15">Google review reply drafter</h2>
+<p style="margin: 0; font-size: 16px; color: #B4C0CE">Pick a review and a tone. A reply is drafted in your voice, checked, and then waits for you to edit or approve. Nothing is posted until you say so.</p>
+</div>
+<span class="mono" style="font-size: 12px; letter-spacing: 0.12em; color: #5FE1FF"><span class="livedot"></span> REVIEWS // {{rvUnanswered}} AWAITING A REPLY</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 14px; font-weight: 600">1. Choose a review</span>
+<sc-for list="{{rvList}}" as="r" hint-placeholder-count="3">
+<button type="button" onClick="{{r.pick}}" aria-pressed="{{r.pressed}}" style="text-align: left; background: {{r.bg}}; border: {{r.border}}; border-radius: 12px; padding: 14px; color: #EEF4FA; cursor: pointer; display: flex; flex-direction: column; gap: 6px; font-family: 'Plus Jakarta Sans', sans-serif">
+<span style="display: flex; justify-content: space-between; gap: 8px; width: 100%"><strong style="font-size: 15px">{{r.name}}</strong><span style="color: #FFC46B; letter-spacing: 2px">{{r.stars}}</span></span>
+<span style="font-size: 14px; color: #B4C0CE">"{{r.text}}"</span>
+<span class="mono" style="font-size: 11px; letter-spacing: 0.08em; color: {{r.tagC}}">{{r.tags}}</span>
+</button>
+</sc-for>
+<span style="font-size: 14px; font-weight: 600; margin-top: 4px">2. Choose a tone</span>
+<div role="group" aria-label="Reply tone" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{rvTones}}" as="t" hint-placeholder-count="3">
+<button type="button" class="pill" aria-pressed="{{t.pressed}}" onClick="{{t.pick}}">{{t.label}}</button>
+</sc-for>
+</div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 14px; font-weight: 600">3. Draft, check and approve</span>
+<sc-if value="{{rvTyping}}" hint-placeholder-val="{{ false }}">
+<div class="caret" aria-live="off" style="min-height: 120px; border: 1px solid #5FE1FF; border-radius: 10px; padding: 12px; font-size: 15px; background: #05080E; white-space: pre-wrap">{{rvShown}}</div>
+</sc-if>
+<sc-if value="{{rvEditable}}" hint-placeholder-val="{{ false }}">
+<label style="display: flex; flex-direction: column; gap: 4px"><span class="mono" style="font-size: 11px; letter-spacing: 0.12em; color: #8A98AB">DRAFT REPLY · EDIT FREELY · {{rvChars}} CHARACTERS</span><textarea class="reply" value="{{rvText}}" onChange="{{rvEdit}}"></textarea></label>
+</sc-if>
+<sc-if value="{{rvIdle}}" hint-placeholder-val="{{ true }}">
+<div style="min-height: 120px; border: 1px dashed #2A3A4E; border-radius: 10px; padding: 12px; font-size: 15px; color: #8A98AB; display: flex; align-items: center; justify-content: center; text-align: center">Press "Draft reply" to see a reply written in the tone you chose.</div>
+</sc-if>
+<div style="background: #05080E; border: 1px solid #1C2836; border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<span class="mono" style="font-size: 11px; letter-spacing: 0.14em; color: #8A98AB">CHECKS ON THE CURRENT DRAFT</span>
+<sc-for list="{{rvChecks}}" as="c" hint-placeholder-count="4">
+<div style="display: flex; gap: 10px; font-size: 14px"><span class="mono" style="width: 18px; flex: none; color: {{c.color}}; font-weight: 700">{{c.icon}}</span><span style="color: {{c.tc}}">{{c.label}}</span></div>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><button type="button" class="btn" onClick="{{rvDraft}}" disabled="{{rvDraftDisabled}}">{{rvDraftLabel}}</button><button type="button" class="btn2" onClick="{{rvPost}}" disabled="{{rvPostDisabled}}">Approve and post</button><button type="button" class="btn2" onClick="{{rvReset}}">Reset</button></div>
+<sc-if value="{{rvPosted}}" hint-placeholder-val="{{ false }}">
+<div class="gcard" aria-label="Preview of the posted review and reply">
+<div style="display: flex; justify-content: space-between; gap: 8px"><strong>{{rvCur.name}}</strong><span style="color: #C9861A; letter-spacing: 2px">{{rvCur.stars}}</span></div>
+<span style="font-size: 14px">{{rvCur.text}}</span>
+<div style="border-left: 3px solid #5FE1FF; padding-left: 10px; display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 13px">Response from the owner · just now</strong><span style="font-size: 14px; white-space: pre-wrap">{{rvText}}</span></div>
+<span class="mono" style="font-size: 11px; color: #4A5868">PREVIEW · SIMULATION · NOT POSTED TO GOOGLE</span>
+</div>
+</sc-if>
+<p aria-live="polite" style="margin: 0; font-size: 14px; color: #B4C0CE">{{rvStatus}}</p>
+</div>
+</div>
+</div>
+
+<div id="roster" class="hud reveal" style="background: #0C131E; border: 1px solid #1C2836; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: flex-end">
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 700px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #FFB27A; background: #2A1A10; padding: 4px 10px; border-radius: 999px">Interactive demo · sample data</span>
+<h2 style="margin: 0; font-size: 30px; line-height: 1.15">Roster and timesheet helper</h2>
+<p style="margin: 0; font-size: 16px; color: #B4C0CE">Tap any shift to change it. Hours, wage cost and warnings update instantly: days without an opening or closing shift, staff over their contracted 40 hours, and less than 11 hours' rest between shifts (an example store policy). Then try a swap request.</p>
+</div>
+<span class="mono" style="font-size: 12px; letter-spacing: 0.12em; color: #5FE1FF"><span class="livedot"></span> ROSTER // WEEK OF 7 DEC (SAMPLE)</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px; color: #B4C0CE">
+<sc-for list="{{roLegend}}" as="l" hint-placeholder-count="4">
+<span style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border: 1px solid #1C2836; border-radius: 999px"><span style="width: 10px; height: 10px; border-radius: 3px; background: {{l.c}}"></span>{{l.t}}</span>
+</sc-for>
+</div>
+<span class="swipe mono" style="font-size: 11px; letter-spacing: 0.1em; color: #8A98AB">SWIPE SIDEWAYS TO SEE THE WHOLE WEEK →</span>
+<div style="overflow-x: auto; border: 1px solid #1C2836; border-radius: 10px; padding: 10px">
+<div role="table" aria-label="Weekly roster" style="min-width: 760px; display: flex; flex-direction: column; gap: 6px">
+<div role="row" class="mono" style="display: grid; grid-template-columns: 120px repeat(7, minmax(0, 1fr)) 64px 84px; gap: 6px; font-size: 11px; letter-spacing: 0.1em; color: #8A98AB; text-transform: uppercase">
+<span role="columnheader">Staff</span>
+<sc-for list="{{roDays}}" as="dy" hint-placeholder-count="7"><span role="columnheader" style="text-align: center; color: {{dy.c}}">{{dy.t}}</span></sc-for>
+<span role="columnheader" style="text-align: right">Hours</span><span role="columnheader" style="text-align: right">Cost</span>
+</div>
+<sc-for list="{{roRows}}" as="row" hint-placeholder-count="5">
+<div role="row" style="display: grid; grid-template-columns: 120px repeat(7, minmax(0, 1fr)) 64px 84px; gap: 6px; align-items: center">
+<span role="rowheader" style="font-size: 14px"><strong>{{row.name}}</strong><br><span class="mono" style="font-size: 11px; color: #8A98AB">{{row.rate}}/h</span></span>
+<sc-for list="{{row.cells}}" as="cl" hint-placeholder-count="7">
+<span role="cell" style="display: flex"><button type="button" class="cell" aria-label="{{cl.aria}}" onClick="{{cl.cycle}}" style="width: 100%; background: {{cl.bg}}; color: {{cl.fg}}; border-color: {{cl.bc}}">{{cl.t}}</button></span>
+</sc-for>
+<span class="mono" style="text-align: right; font-size: 14px; color: {{row.hc}}">{{row.hours}}</span><span class="mono" style="text-align: right; font-size: 13px; color: #B4C0CE">{{row.cost}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<sc-for list="{{roKpis}}" as="k" hint-placeholder-count="4">
+<div style="flex: 1 1 140px; background: #05080E; border: 1px solid #1C2836; border-radius: 10px; padding: 12px 14px"><div class="mono" style="font-size: 11px; letter-spacing: 0.12em; color: #8A98AB">{{k.label}}</div><div style="font-size: 24px; font-weight: 700; color: {{k.color}}">{{k.value}}</div></div>
+</sc-for>
+</div>
+<div style="background: #05080E; border: 1px solid #1C2836; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+<span class="mono" style="font-size: 11px; letter-spacing: 0.14em; color: #8A98AB">WARNINGS</span>
+<sc-for list="{{roWarn}}" as="w" hint-placeholder-count="2">
+<div style="display: flex; gap: 10px; font-size: 14px"><span class="mono" style="width: 18px; flex: none; color: {{w.color}}; font-weight: 700">{{w.icon}}</span><span>{{w.text}}</span></div>
+</sc-for>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; border: 1px solid #2A3A4E; border-radius: 10px; padding: 14px">
+<strong style="font-size: 15px">Shift swap request</strong>
+<span style="font-size: 14px; color: #B4C0CE">{{roSwapText}}</span>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><button type="button" class="btn2" onClick="{{roRequest}}" disabled="{{roRequestDisabled}}">Simulate a swap request</button><button type="button" class="btn" onClick="{{roApprove}}" disabled="{{roApproveDisabled}}">Approve swap</button></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><button type="button" class="btn" onClick="{{roExport}}">Prepare timesheet for payroll</button><button type="button" class="btn2" onClick="{{roReset}}">Reset roster</button></div>
+<p aria-live="polite" style="margin: 0; font-size: 14px; color: #B4C0CE">{{roStatus}}</p>
+</div>
+</section>
+
+<section id="product-demos" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 64px; display: flex; flex-direction: column; gap: 32px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 8px"><h2 style="margin: 0; font-size: 32px">Product demos</h2><p style="margin: 0; font-size: 16px; color: #B4C0CE">Hands-on previews of two of our <a href="products.html">products</a>. Both run entirely in your browser with sample data.</p></div>
+
+<div id="axiom" class="hud reveal" style="background: #0C131E; border: 1px solid #1C2836; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: flex-end">
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 700px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #FFB27A; background: #2A1A10; padding: 4px 10px; border-radius: 999px">Product demo · from $1,000</span>
+<h2 style="margin: 0; font-size: 30px; line-height: 1.15">AXIOM-01 – talk to the offline assistant</h2>
+<p style="margin: 0; font-size: 16px; color: #B4C0CE">Ask a question or tap a suggestion. This preview answers from a sample store's data with scripted replies, so you can see how AXIOM-01 works day to day. The installed version runs a real AI model on your own computer.</p>
+</div>
+<span class="mono" style="font-size: 12px; letter-spacing: 0.12em; color: {{axModeColor}}"><span class="livedot"></span> {{axModeLabel}}</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div class="axwrap"><canvas ref="{{setAxCanvas}}" style="height: 320px" role="img" aria-label="AXIOM-01, a head and shoulders formed from glowing particles. An aura pulses while he speaks."></canvas>
+<div class="hudtxt" style="top: 12px; left: 14px">AXIOM · 01<br>MOOD <b>{{axMood}}</b><br>MODE <b>{{axModeShort}}</b></div>
+<div class="hudtxt" style="top: 12px; right: 14px; text-align: right">NETWORK <b>{{axNet}}</b><br>DATA SENT <b>{{axSent}}</b><br>STATE <b>{{axState}}</b></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center"><button type="button" class="pill" aria-pressed="{{axOnlinePressed}}" onClick="{{axToggleOnline}}">{{axOnlineLabel}}</button><span style="font-size: 13px; color: #8A98AB">Online mode is optional and off by default.</span></div>
+<sc-if value="{{axConfirm}}" hint-placeholder-val="{{ false }}">
+<div class="prompt" style="border: 1px solid #FF9A5C; background: rgba(255,154,92,.06)"><strong>Turn on online mode?</strong><span style="color: #B4C0CE">Online mode sends your questions over the internet to a third-party AI service, for tasks that need it, such as voice or the latest information. In this demo nothing is actually sent.</span><div style="display: flex; gap: 10px; flex-wrap: wrap"><button type="button" class="btn" onClick="{{axOnlineYes}}">Turn on for this session</button><button type="button" class="btn2" onClick="{{axOnlineNo}}">Stay offline</button></div></div>
+</sc-if>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div class="chat" ref="{{setChatBox}}" aria-live="polite" aria-busy="{{axBusyStr}}" aria-label="Conversation with AXIOM-01">
+<sc-for list="{{axMsgs}}" as="m" hint-placeholder-count="2">
+<div class="msg" style="align-self: {{m.align}}; background: {{m.bg}}; border: {{m.border}}; color: {{m.fg}}"><span class="mono" style="display: block; font-size: 10px; letter-spacing: 0.14em; color: {{m.lc}}; margin-bottom: 2px">{{m.who}}</span>{{m.text}}</div>
+</sc-for>
+</div>
+<div role="group" aria-label="Suggested questions" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{axChips}}" as="c" hint-placeholder-count="5">
+<button type="button" class="chip2" onClick="{{c.ask}}" disabled="{{axBusy}}">{{c.q}}</button>
+</sc-for>
+</div>
+<form onSubmit="{{axSubmit}}" style="display: flex; gap: 10px">
+<label style="flex: 1; min-width: 0"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Ask AXIOM-01 a question</span><input type="text" value="{{axDraft}}" onChange="{{axType}}" placeholder="Type a question, e.g. what should I reorder?" style="width: 100%; box-sizing: border-box; min-height: 44px; border: 1px solid #2A3A4E; border-radius: 8px; padding: 10px 12px; font: 15px 'Plus Jakarta Sans', sans-serif"></label>
+<button type="submit" class="btn" disabled="{{axBusy}}">Send</button>
+</form>
+<div style="display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap"><span style="font-size: 13px; color: #8A98AB">Sample data and scripted replies. Nothing you type leaves this page.</span><button type="button" class="btn2" onClick="{{axReset}}" style="min-height: 40px; padding: 8px 14px">Clear chat</button></div>
+</div>
+</div>
+</div>
+
+<div id="vision" class="hud reveal" style="background: #0C131E; border: 1px solid #1C2836; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: flex-end">
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 720px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; color: #FFB27A; background: #2A1A10; padding: 4px 10px; border-radius: 999px">Product demo · from $800</span>
+<h2 style="margin: 0; font-size: 30px; line-height: 1.15">Vision + Loss Prevention – live store counts</h2>
+<p style="margin: 0; font-size: 16px; color: #B4C0CE">A simulated evening rush, seen the way the system sees it: every shopper is an anonymous dot, never a face. Watch the counts, turn on the heatmap, and act on the prompts as they appear.</p>
+</div>
+<span class="mono" style="font-size: 12px; letter-spacing: 0.12em; color: #5FE1FF"><span class="livedot"></span> SIMULATED CAMERA // {{vClock}}</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<div role="group" aria-label="Traffic level" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{vTraffic}}" as="t" hint-placeholder-count="3"><button type="button" class="pill" aria-pressed="{{t.pressed}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for>
+</div>
+<button type="button" class="pill" aria-pressed="{{vFastPressed}}" onClick="{{vToggleFast}}">Speed ×3</button>
+<button type="button" class="pill" aria-pressed="{{vHeatPressed}}" onClick="{{vToggleHeat}}">Heatmap</button>
+<button type="button" class="btn2" onClick="{{vTogglePlay}}">{{vPlayLabel}}</button>
+<button type="button" class="btn2" onClick="{{vReset}}">Reset</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<div style="flex: 2 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<div class="vwrap"><canvas ref="{{setVCanvas}}" style="aspect-ratio: 5 / 3" role="img" aria-label="Top-down plan of a sample store. Shoppers appear as moving dots between the door, aisles, chilled section, café and checkouts."></canvas></div>
+<span style="font-size: 13px; color: #8A98AB">Simulation with sample data. People are anonymised before analysis, only counts are kept, and nobody is identified or scored.</span>
+</div>
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<sc-for list="{{vKpis}}" as="k" hint-placeholder-count="4">
+<div style="background: #05080E; border: 1px solid #1C2836; border-radius: 10px; padding: 10px 12px"><div class="mono" style="font-size: 10px; letter-spacing: 0.12em; color: #8A98AB">{{k.label}}</div><div style="font-size: 24px; font-weight: 700; color: {{k.color}}">{{k.value}}</div></div>
+</sc-for>
+</div>
+<div style="background: #05080E; border: 1px solid #1C2836; border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<span class="mono" style="font-size: 10px; letter-spacing: 0.12em; color: #8A98AB">VISITS BY ZONE · AVG TIME</span>
+<sc-for list="{{vZones}}" as="z" hint-placeholder-count="5">
+<div style="display: grid; grid-template-columns: 70px minmax(0, 1fr) 56px; gap: 8px; align-items: center; font-size: 13px"><span>{{z.name}}</span><span class="bar"><span style="width: {{z.w}}; background: linear-gradient(90deg,#5FE1FF,#9B7BFF)"></span></span><span class="mono" style="text-align: right; color: #B4C0CE">{{z.avg}}</span></div>
+</sc-for>
+</div>
+<div style="background: #05080E; border: 1px solid #1C2836; border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<span class="mono" style="font-size: 10px; letter-spacing: 0.12em; color: #8A98AB">VISITORS BY HOUR</span>
+<div style="display: flex; align-items: flex-end; gap: 6px; height: 70px">
+<sc-for list="{{vHours}}" as="h" hint-placeholder-count="6"><div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; height: 100%; justify-content: flex-end"><span class="mono" style="font-size: 10px; color: #B4C0CE">{{h.n}}</span><span style="width: 100%; height: {{h.hgt}}; min-height: 2px; border-radius: 3px 3px 0 0; background: {{h.c}}"></span><span class="mono" style="font-size: 10px; color: #8A98AB">{{h.t}}</span></div></sc-for>
+</div>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px" aria-live="polite">
+<span class="mono" style="font-size: 11px; letter-spacing: 0.14em; color: #8A98AB">STAFF PROMPTS</span>
+<sc-if value="{{vNoPrompts}}" hint-placeholder-val="{{ true }}"><span style="font-size: 14px; color: #8A98AB">No prompts right now. Prompts appear when the queue builds or the staff-only area is entered.</span></sc-if>
+<sc-for list="{{vPrompts}}" as="p" hint-placeholder-count="1">
+<div class="prompt" style="border: 1px solid {{p.c}}; background: {{p.bg}}"><span class="mono" style="font-size: 11px; letter-spacing: 0.12em; color: {{p.c}}">{{p.tag}}</span><span>{{p.text}}</span><div style="display: flex; gap: 10px; flex-wrap: wrap"><button type="button" class="btn" onClick="{{p.act}}" style="min-height: 40px; padding: 8px 14px">{{p.actLabel}}</button><button type="button" class="btn2" onClick="{{p.dismiss}}" style="min-height: 40px; padding: 8px 14px">Dismiss</button></div></div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="projects" style="background: #0C131E; border-top: 1px solid #1C2836; border-bottom: 1px solid #1C2836">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-direction: column; gap: 24px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 8px; max-width: 760px"><h2 style="margin: 0; font-size: 32px">Personal projects</h2><p style="margin: 0; font-size: 17px; color: #B4C0CE">Projects developed by our founder to build and demonstrate these capabilities. All use synthetic or sample data; none are client work.</p><p style="margin: 0; font-size: 15px; color: #8A98AB">More of the founder's retail analytics work, including a promotion analysis and the Catchment Mission Fit study, is on the <a href="https://pavi44m.github.io/pavibamunu/" target="_blank" rel="noopener noreferrer">founder's portfolio ↗</a>. Shelly's source code is public on <a href="https://github.com/Pavi44M/Agent-Shelly-0.3" target="_blank" rel="noopener noreferrer">GitHub ↗</a>.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div class="hud tile reveal" style="flex: 1 1 300px; border: 1px solid #1C2836; border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 12px; font-weight: 600; color: #8A98AB">Personal project</span><h3 style="margin: 0; font-size: 19px">Shelly – analytics agent</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">A retail analytics agent that turns store data into sales digests, forecasts and plain-English answers, with modules for operations, loss prevention and commercial decisions.</p><a href="https://pavi44m.github.io/Agent-Shelly-0.3/" target="_blank" rel="noopener noreferrer" aria-label="Open Shelly (opens in a new tab)" style="font-size: 15px; font-weight: 600; padding: 12px 0; display: inline-block">Open live project ↗</a></div>
+<div class="hud tile reveal" style="flex: 1 1 300px; border: 1px solid #1C2836; border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 12px; font-weight: 600; color: #8A98AB">Personal project · synthetic data</span><h3 style="margin: 0; font-size: 19px">Supply-chain dashboard</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">Stock, orders and customers for a medical-supplies importer, modelled on a supply-chain internship. Shows reorder points and slow-moving stock.</p><a href="https://pavi44m.github.io/Agent-Shelly-0.3/supply-chain/" target="_blank" rel="noopener noreferrer" aria-label="Open the supply-chain dashboard (opens in a new tab)" style="font-size: 15px; font-weight: 600; padding: 12px 0; display: inline-block">Open live project ↗</a></div>
+<div class="hud tile reveal" style="flex: 1 1 300px; border: 1px solid #1C2836; border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 12px; font-weight: 600; color: #8A98AB">Personal project · sample data</span><h3 style="margin: 0; font-size: 19px">Virtual store floor</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">A 3D store plan built from a sample floor layout, showing sales, margin and waste shelf by shelf.</p><a href="https://pavi44m.github.io/Agent-Shelly-0.3/store/" target="_blank" rel="noopener noreferrer" aria-label="Open the virtual store floor (opens in a new tab)" style="font-size: 15px; font-weight: 600; padding: 12px 0; display: inline-block">Open live project ↗</a></div>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 32px">Real results: coming soon</h2>
+<p style="margin: 0; font-size: 17px; color: #B4C0CE">Axiom Retail is new. The first three retail clients join a founding pilot, and their measured results, with their permission, will appear here. No invented numbers, ever.</p>
+</div>
+<a href="pilot.html" style="background: #16100B; color: #EEF4FA; border: 1px solid #3A2414; text-decoration: none; padding: 14px 22px; border-radius: 8px; font-weight: 600; font-size: 16px">Learn about the pilot</a>
+</section>
+
+<section id="book" style="background: #1C130D">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-direction: column; gap: 16px; align-items: flex-start">
+<h2 style="margin: 0; font-size: 34px; line-height: 1.15">Want a demo built around your store?</h2>
+<p style="margin: 0; font-size: 17px; color: #B4C0CE; max-width: 640px">Book the free 30-minute audit. If one of these suits your business, we will demonstrate it live using examples like yours.</p>
+<a href="contact.html#message" style="background: {{accent}}; color: #05080E; text-decoration: none; padding: 14px 22px; border-radius: 8px; font-weight: 600; font-size: 16px">Book my free audit</a>
+<p style="margin: 0; font-size: 15px; color: #B4C0CE">Or email <a href="mailto:hello@axiomretail.co.nz">hello@axiomretail.co.nz</a> · Call <a href="tel:+64225444799" style="white-space: nowrap">+64 22 544 4799</a></p>
+</div>
+</section>
+</main>
+
+<footer style="background: #06070A; color: #8A98AB; border-top: 1px solid #1C2836">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px">
+<span>© 2026 Axiom Retail · Auckland, New Zealand</span>
+<span><a href="contact.html" style="color: #8A98AB; padding: 12px 4px; display: inline-block">Contact</a> · <a href="privacy.html" style="color: #8A98AB; padding: 12px 4px; display: inline-block">Privacy policy</a> · <a href="terms.html" style="color: #8A98AB; padding: 12px 4px; display: inline-block">Terms</a></span>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#FF9A5C","options":["#FF9A5C","#FFC46B","#5FE1FF","#9B7BFF"]},"$preview":{"width":1440,"height":7000}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.setRoot = (el) => { this.root = el; };
+    this.state = { inv: 0, t: 0, decision: null, day: 0, mode: 1, ordered: false, sent: false, rv: 0, tone: 0, typed: -1, edit: null, posted: false, done: [], grid: null, swap: 0, exported: false, ax: [], axTyping: null, axDraft: '', online: false, axConfirm: false, vSnap: null, vTraffic: 1, vFast: false, vHeat: false, vPlay: true };
+    this.axiomPts = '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';
+    this.setAxCanvas = (el) => { this.axCanvas = el; }; this.setVCanvas = (el) => { this.vCanvas = el; }; this.setChatBox = (el) => { this.chatBox = el; }; this.timers = {}; }
+  componentDidMount() {
+    let reduce = false; try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+    this.reduce = reduce;
+    const root = this.root || document;
+    if (!reduce && 'IntersectionObserver' in window && this.root) {
+      this.root.classList.add('js-reveal');
+      this.io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); this.io.unobserve(e.target); } }), { threshold: 0.12 });
+      root.querySelectorAll('.reveal').forEach(el => this.io.observe(el));
+      this.revealTimer = setTimeout(() => root.querySelectorAll('.reveal').forEach(e => e.classList.add('in')), 2500);
+    }
+    this.onMove = (e) => { const t = e.target.closest && e.target.closest('.tile'); if (!t) return; const r = t.getBoundingClientRect(); t.style.setProperty('--mx', (e.clientX - r.left) + 'px'); t.style.setProperty('--my', (e.clientY - r.top) + 'px'); };
+    document.addEventListener('pointermove', this.onMove, { passive: true });
+    this.startAxiom(); this.startVision();
+    if (reduce) this.setState({ vPlay: false });
+  }
+  componentDidUpdate() { if (this.chatBox && this.lastMsgs !== this.state.ax.length + (this.state.axTyping ? this.state.axTyping.n : 0)) { this.lastMsgs = this.state.ax.length + (this.state.axTyping ? this.state.axTyping.n : 0); this.chatBox.scrollTop = this.chatBox.scrollHeight; } }
+  componentWillUnmount() { this.dead = true; cancelAnimationFrame(this.axRaf); cancelAnimationFrame(this.vRaf); if (this.visIO) this.visIO.disconnect(); Object.values(this.timers).forEach(t => clearInterval(t)); this.timers = {}; clearTimeout(this.revealTimer); if (this.io) this.io.disconnect(); document.removeEventListener('pointermove', this.onMove); }
+
+  isVisible(el) { if (!el) return false; const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < (window.innerHeight || 800) && r.width > 0; }
+  startAxiom() {
+    const bin = atob(this.axiomPts); const P = []; for (let i = 0; i + 2 < bin.length; i += 3) P.push({ x: bin.charCodeAt(i) / 255, y: bin.charCodeAt(i + 1) / 254, b: bin.charCodeAt(i + 2) === 1, ph: Math.random() * 6.283, s: Math.random() * 1.1 + 0.5 });
+    const dust = []; for (let i = 0; i < 70; i++) dust.push({ x: Math.random(), y: Math.random(), vx: (Math.random() - .5) * .0006, vy: (Math.random() - .5) * .0006, s: Math.random() * 1.4 + .3 });
+    let speak = 0;
+    const frame = (ts) => {
+      if (this.dead) return;
+      this.axRaf = requestAnimationFrame(frame);
+      const c = this.axCanvas; if (!c || !this.isVisible(c)) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2), w = c.clientWidth, h = c.clientHeight;
+      if (c.width !== Math.round(w * dpr) || c.height !== Math.round(h * dpr)) { c.width = Math.round(w * dpr); c.height = Math.round(h * dpr); }
+      const g = c.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, h);
+      const t = ts / 1000, talking = !!this.state.axTyping, thinking = this.state.axTyping && this.state.axTyping.n === 0;
+      speak += ((talking ? 1 : 0) - speak) * 0.06;
+      const AR = 1.268; let bh = h * 0.92, bw = bh * AR; if (bw > w * 0.98) { bw = w * 0.98; bh = bw / AR; }
+      const bx = w / 2 - bw / 2, by = h - bh;
+      const cx = w / 2, cy = by + bh * 0.38;
+      const online = this.state.online;
+      const ac = online ? [155, 123, 255] : (talking ? [95, 225, 255] : [255, 154, 92]);
+      for (let k = 0; k < 3; k++) { const ph = ((t * 0.5 + k / 3) % 1); const r = bh * (0.28 + ph * 0.5);
+        g.beginPath(); g.ellipse(cx, cy, r * 0.82, r, 0, 0, 6.283); g.strokeStyle = 'rgba(' + ac.join(',') + ',' + ((1 - ph) * (0.10 + speak * 0.28)).toFixed(3) + ')'; g.lineWidth = 1.2 + speak * 1.5; g.stroke(); }
+      dust.forEach(p => { p.x = (p.x + p.vx + 1) % 1; p.y = (p.y + p.vy + 1) % 1; g.fillStyle = 'rgba(180,192,206,.25)'; g.fillRect(p.x * w, p.y * h, p.s, p.s); });
+      for (let i = 0; i < P.length; i++) { const p = P[i];
+        let x = bx + p.x * bw, y = by + p.y * bh;
+        const jit = 0.6 + (thinking ? 1.6 : 0); x += Math.sin(t * 1.3 + p.ph) * jit; y += Math.cos(t * 1.1 + p.ph) * jit;
+        const wave = speak * Math.max(0, Math.sin((p.y * 14) - t * 7)) ;
+        const a = p.b ? 0.95 : (0.45 + wave * 0.5);
+        g.fillStyle = p.b ? 'rgba(238,244,250,' + a + ')' : (wave > 0.3 ? 'rgba(' + ac.join(',') + ',' + a.toFixed(2) + ')' : 'rgba(200,210,235,' + a.toFixed(2) + ')');
+        const s = p.s * (1 + wave * 0.6); g.fillRect(x - s / 2, y - s / 2, s, s); }
+    };
+    this.axRaf = requestAnimationFrame(frame);
+  }
+  startVision() {
+    // store plan in logical units 100 x 60
+    const Z = { door: { x: 8, y: 54 }, aisles: { x: 40, y: 30, w: 22, h: 26 }, chilled: { x: 6, y: 6, w: 22, h: 12 }, cafe: { x: 70, y: 6, w: 18, h: 16 }, fresh: { x: 6, y: 24, w: 14, h: 18 }, staff: { x: 90, y: 4, w: 9, h: 14 } };
+    const TILL = [{ x: 76, y: 48 }, { x: 88, y: 48 }];
+    const V = this.v = { agents: [], tIn: 0, tOut: 0, simMin: 16 * 60 + 30, heat: new Float32Array(50 * 30), hour: {}, zone: { Aisles: [0, 0], Chilled: [0, 0], Café: [0, 0], Fresh: [0, 0] }, tills: 1, served: [0, 0], prompts: [], lastSnap: 0, staffCool: 0, queueCool: 0, id: 0, acc: 0 };
+    const ZN = { aisles: 'Aisles', chilled: 'Chilled', cafe: 'Café', fresh: 'Fresh' };
+    const rnd = (a, b) => a + Math.random() * (b - a);
+    const pt = (z) => ({ x: rnd(z.x + 2, z.x + z.w - 2), y: rnd(z.y + 2, z.y + z.h - 2) });
+    const spawn = () => { const keys = ['aisles', 'chilled', 'cafe', 'fresh']; const n = 1 + (Math.random() * 3 | 0); const plan = [];
+      for (let i = 0; i < n; i++) { const k = keys[Math.random() * 4 | 0]; plan.push({ k, p: pt(Z[k]), dwell: rnd(2, 6) }); }
+      if (Math.random() < 0.025) plan.splice(1, 0, { k: 'staff', p: pt(Z.staff), dwell: rnd(2, 4) });
+      V.agents.push({ id: V.id++, x: Z.door.x, y: Z.door.y + 4, plan, i: 0, st: 'walk', wait: 0, sp: rnd(5, 8), hue: Math.random() < .5 ? 0 : 1 });
+      V.tIn++; const hr = Math.floor(V.simMin / 60); V.hour[hr] = (V.hour[hr] || 0) + 1; };
+    const queue = () => V.agents.filter(a => a.st === 'queue');
+    let last = 0;
+    const step = (dt) => {
+      const tf = [0.45, 1, 1.9][this.state.vTraffic]; const hr = V.simMin / 60; const peak = 1 + 0.6 * Math.exp(-Math.pow(hr - 17.6, 2) / 0.8);
+      V.acc += dt * 0.32 * tf * peak; while (V.acc > 1) { V.acc -= 1; spawn(); }
+      V.simMin += dt * 1.0;
+      const q = queue();
+      V.agents.forEach(a => {
+        let tgt;
+        if (a.st === 'walk') { tgt = a.i < a.plan.length ? a.plan[a.i].p : { x: 70 + (q.length % 6) * -4, y: 54 };
+          if (a.i >= a.plan.length) { a.st = 'toq'; } }
+        if (a.st === 'dwell') { a.wait -= dt; const pz = a.plan[a.i]; a.x += Math.sin(a.id + V.simMin) * 0.02; if (a.wait <= 0) { const zn = ZN[pz.k]; if (zn) { V.zone[zn][0]++; V.zone[zn][1] += pz.dwell; } a.i++; a.st = 'walk'; } return; }
+        if (a.st === 'toq') { const pos = q.indexOf(a); const idx = pos < 0 ? q.length : pos; tgt = { x: 82 - idx * 3.2, y: 56 }; }
+        if (a.st === 'queue') { const idx = q.indexOf(a); tgt = { x: 82 - idx * 3.2, y: 56 }; }
+        if (a.st === 'serve') { a.wait -= dt; if (a.wait <= 0) { a.st = 'exit'; } tgt = TILL[a.till]; }
+        if (a.st === 'exit') tgt = { x: Z.door.x, y: 62 };
+        const dx = tgt.x - a.x, dy = tgt.y - a.y, dist = Math.hypot(dx, dy), mv = a.sp * dt;
+        if (dist > mv) { a.x += dx / dist * mv; a.y += dy / dist * mv; }
+        else { a.x = tgt.x; a.y = tgt.y;
+          if (a.st === 'walk' && a.i < a.plan.length) { a.st = 'dwell'; a.wait = a.plan[a.i].dwell;
+            if (a.plan[a.i].k === 'staff' && V.staffCool <= 0) { V.staffCool = 40; const tm = this.fmtTime(V.simMin); V.prompts.push({ id: 's' + a.id, type: 'staff', text: 'Someone entered the staff-only area at ' + tm + '. A team member could check whether they need help or are lost.' }); } }
+          else if (a.st === 'toq') a.st = 'queue';
+          else if (a.st === 'exit') { a.gone = true; V.tOut++; } }
+        const hx = Math.min(49, Math.max(0, a.x / 2 | 0)), hy = Math.min(29, Math.max(0, a.y / 2 | 0)); V.heat[hy * 50 + hx] += dt;
+      });
+      // serve
+      for (let t = 0; t < V.tills; t++) { if (!V.agents.some(a => a.st === 'serve' && a.till === t)) { const nq = queue()[0]; if (nq) { nq.st = 'serve'; nq.till = t; nq.wait = rnd(3, 5); V.served[t]++; } } }
+      V.agents = V.agents.filter(a => !a.gone);
+      V.staffCool -= dt; V.queueCool -= dt;
+      const ql = queue().length;
+      if (ql >= 4 && V.tills === 1 && V.queueCool <= 0 && !V.prompts.some(p => p.type === 'queue')) { V.queueCool = 30; V.prompts.push({ id: 'q' + Math.round(V.simMin), type: 'queue', text: ql + ' people are waiting at checkout 1 (' + this.fmtTime(V.simMin) + '). Open checkout 2?' }); }
+      if (ql === 0 && V.tills === 2 && (V.clearT || 0) >= 45 && !V.prompts.some(p => p.type === 'close')) { V.prompts.push({ id: 'c' + Math.round(V.simMin), type: 'close', text: 'The queue has been clear for a while. Checkout 2 could close so the team can restock.' }); }
+      if (ql > 0) V.clearT = 0; else V.clearT = (V.clearT || 0) + dt;
+    };
+    const draw = (c) => {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2), w = c.clientWidth, h = c.clientHeight;
+      if (c.width !== Math.round(w * dpr) || c.height !== Math.round(h * dpr)) { c.width = Math.round(w * dpr); c.height = Math.round(h * dpr); }
+      const g = c.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const sx = w / 100, sy = h / 60;
+      g.fillStyle = '#070B12'; g.fillRect(0, 0, w, h);
+      g.strokeStyle = 'rgba(95,225,255,.06)'; g.lineWidth = 1; for (let x = 0; x <= 100; x += 5) { g.beginPath(); g.moveTo(x * sx, 0); g.lineTo(x * sx, h); g.stroke(); } for (let y = 0; y <= 60; y += 5) { g.beginPath(); g.moveTo(0, y * sy); g.lineTo(w, y * sy); g.stroke(); }
+      const zone = (z, label, col) => { g.fillStyle = col.replace('A', '.10'); g.fillRect(z.x * sx, z.y * sy, z.w * sx, z.h * sy); g.strokeStyle = col.replace('A', '.55'); g.strokeRect(z.x * sx, z.y * sy, z.w * sx, z.h * sy); g.fillStyle = col.replace('A', '.9'); const fs = Math.max(7, Math.min(10, sx * 1.4)); g.font = '700 ' + fs + 'px JetBrains Mono, monospace'; g.fillText(label, z.x * sx + 3, z.y * sy + fs + 3); };
+      zone(Z.chilled, 'CHILLED', 'rgba(95,225,255,A)'); zone(Z.fresh, 'FRESH', 'rgba(95,225,255,A)'); zone(Z.cafe, 'CAFÉ', 'rgba(255,196,107,A)'); zone(Z.staff, 'STAFF', 'rgba(255,107,107,A)');
+      zone(Z.aisles, 'AISLES', 'rgba(155,123,255,A)'); g.fillStyle = 'rgba(155,123,255,.25)'; for (let i = 0; i < 4; i++) g.fillRect((Z.aisles.x + 2 + i * 5.4) * sx, (Z.aisles.y + 5) * sy, 2 * sx, (Z.aisles.h - 8) * sy);
+      TILL.forEach((t, i) => { const open = i < V.tills; g.fillStyle = open ? 'rgba(255,154,92,.85)' : 'rgba(74,88,104,.6)'; g.fillRect((t.x - 3) * sx, (t.y - 4) * sy, 6 * sx, 2.5 * sy); g.font = '700 ' + Math.max(7, Math.min(9, sx * 1.3)) + 'px JetBrains Mono, monospace'; g.fillText((open ? 'TILL ' : 'SHUT ') + (i + 1), (t.x - 3) * sx, (t.y - 5.5) * sy); });
+      g.fillStyle = 'rgba(95,225,255,.9)'; g.fillRect(2 * sx, 58.5 * sy, 12 * sx, 1.5 * sy); g.font = '700 9px JetBrains Mono, monospace'; g.fillText('DOOR', 3 * sx, 57 * sy);
+      if (this.state.vHeat) { let mx = 0.001; for (let i = 0; i < V.heat.length; i++) mx = Math.max(mx, V.heat[i]);
+        for (let y = 0; y < 30; y++) for (let x = 0; x < 50; x++) { const v = V.heat[y * 50 + x] / mx; if (v < 0.04) continue; const a = Math.min(0.75, Math.sqrt(v));
+          g.fillStyle = v > 0.6 ? 'rgba(255,107,107,' + a + ')' : (v > 0.25 ? 'rgba(255,154,92,' + a + ')' : 'rgba(155,123,255,' + a + ')'); g.fillRect(x * 2 * sx, y * 2 * sy, 2 * sx + 1, 2 * sy + 1); } }
+      V.agents.forEach(a => { const x = a.x * sx, y = a.y * sy; const col = a.st === 'queue' || a.st === 'serve' ? '255,154,92' : '95,225,255';
+        g.beginPath(); g.arc(x, y, 6, 0, 6.283); g.fillStyle = 'rgba(' + col + ',.15)'; g.fill(); g.beginPath(); g.arc(x, y, 2.6, 0, 6.283); g.fillStyle = 'rgba(' + col + ',.95)'; g.fill(); });
+    };
+    const frame = (ts) => {
+      if (this.dead) return;
+      this.vRaf = requestAnimationFrame(frame);
+      const c = this.vCanvas; const vis = c && this.isVisible(c);
+      const dt0 = last ? Math.min(0.1, (ts - last) / 1000) : 0; last = ts;
+      if (!vis) return;
+      if (this.state.vPlay) { const dt = dt0 * (this.state.vFast ? 3 : 1); for (let k = 0; k < 3; k++) step(dt / 3); }
+      draw(c);
+      if (ts - V.lastSnap > 450) { V.lastSnap = ts; this.setState({ vSnap: this.vSnapshot() }); }
+    };
+    this.vRaf = requestAnimationFrame(frame);
+  }
+  fmtTime(m) { const h = Math.floor(m / 60) % 24, mm = Math.floor(m % 60); return (h > 12 ? h - 12 : h) + ':' + String(mm).padStart(2, '0') + (h >= 12 ? 'pm' : 'am'); }
+  vSnapshot() { const V = this.v; return { tIn: V.tIn, tOut: V.tOut, now: V.agents.length, queue: V.agents.filter(a => a.st === 'queue').length, tills: V.tills, clock: this.fmtTime(V.simMin),
+    hour: Object.assign({}, V.hour), zone: JSON.parse(JSON.stringify(V.zone)), prompts: V.prompts.slice() }; }
+  stopTimer(k) { if (this.timers[k]) { clearInterval(this.timers[k]); delete this.timers[k]; } }
+  renderVals() {
+    const accent = this.props.accent ?? '#FF9A5C';
+    const money = (n) => '$' + n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    const r2 = (n) => Math.round(Number((n * 100).toFixed(6))) / 100;
+    // ---------- Invoice lab ----------
+    const INV = [
+      { label: 'Fresh Produce Co · clean', supplier: 'Fresh Produce Co (sample)', gstNo: '123-456-789', no: 'INV-2041', date: '28 Nov 2026', due: '20 Dec 2026', gstMode: 'ok', dup: false,
+        lines: [['Bananas (kg)', 13, 2.30], ['Apples Braeburn (kg)', 18, 3.10], ['Kumara (kg)', 10, 3.90], ['Lettuce iceberg', 24, 1.85], ['Tomatoes (kg)', 8, 5.40], ['Avocados', 30, 1.20]] },
+      { label: 'Bakehouse Ltd · GST error', supplier: 'Bakehouse Ltd (sample)', gstNo: '987-654-321', no: 'BH-5512', date: '29 Nov 2026', due: '20 Dec 2026', gstMode: 'wrong', dup: false,
+        lines: [['White toast loaf', 40, 2.10], ['Wholemeal loaf', 24, 2.35], ['Croissants (6 pack)', 12, 4.80], ['Hot cross buns (6)', 10, 4.20]] },
+      { label: 'Drinks Co · duplicate', supplier: 'Drinks Co (sample)', gstNo: '456-789-123', no: 'DC-0907', date: '17 Nov 2026', due: '20 Dec 2026', gstMode: 'ok', dup: true,
+        lines: [['Cola 1.5L (12)', 4, 22.80], ['Lemonade 1.5L (12)', 2, 21.60], ['Energy drink 500ml (24)', 2, 57.60], ['Spring water 750ml (24)', 3, 19.20], ['Iced tea 500ml (12)', 2, 18.00]] }
+    ];
+    const s = this.state, iv = INV[s.inv];
+    const L = iv.lines.length, sub = r2(iv.lines.reduce((a, l) => a + l[1] * l[2], 0));
+    const gstExp = r2(sub * 0.15), gstStated = iv.gstMode === 'wrong' ? r2(sub * 0.125) : gstExp, total = r2(sub + gstStated);
+    const tRead = 1 + L, tChk = tRead + 4, t = s.t;
+    const issues = (iv.gstMode === 'wrong' ? 1 : 0) + (iv.dup ? 1 : 0);
+    const awaiting = t >= tChk && !s.decision;
+    const CH = [
+      { title: 'Supplier recognised', ok: true, detail: iv.supplier + ' is an existing contact in Xero' },
+      { title: 'Lines add up', ok: true, detail: L + ' lines · subtotal ' + money(sub) + ' matches' },
+      { title: 'GST at 15%', ok: iv.gstMode === 'ok', detail: iv.gstMode === 'ok' ? 'GST ' + money(gstStated) + ' is correct' : 'Invoice shows ' + money(gstStated) + ', expected ' + money(gstExp) },
+      { title: 'Not a duplicate', ok: !iv.dup, detail: iv.dup ? iv.no + ' was already entered on 18 Nov 2026' : 'No earlier bill with ' + iv.no }
+    ];
+    const invChecks = CH.map((c, i) => { const shown = t >= tRead + 1 + i;
+      return { title: c.title, detail: shown ? c.detail : 'Waiting…', icon: shown ? (c.ok ? '✓' : '!') : '·', color: shown ? (c.ok ? '#5FE1FF' : '#FF9A5C') : '#2A3A4E', titleColor: shown ? '#EEF4FA' : '#8A98AB' }; });
+    const invLines = iv.lines.map((l, i) => { const read = t >= 2 + i, cur = t === 2 + i;
+      return { name: l[0], qty: String(l[1]), unit: money(l[2]), amount: money(r2(l[1] * l[2])), mark: read ? '✓' : '', bg: cur ? 'rgba(95,225,255,.35)' : (read ? 'rgba(95,225,255,.10)' : 'transparent') }; });
+    const stageAt = [t >= 1, t >= tRead, t >= tChk, !!s.decision, s.decision === 'approve'];
+    const stageCur = t === 0 ? -1 : (t < tRead ? 1 : (t < tChk ? 2 : (!s.decision ? 3 : 4)));
+    const invStages = ['RECEIVED', 'READ', 'CHECKED', 'APPROVAL', 'XERO'].map((lb, i) => ({ label: lb,
+      border: i === stageCur ? '1px solid #5FE1FF' : '1px solid #1C2836', color: stageAt[i] ? '#05080E' : (i === stageCur ? '#5FE1FF' : '#8A98AB'),
+      bg: stageAt[i] ? (i === 4 || issues === 0 || i < 2 ? '#5FE1FF' : (i === 3 && s.decision === 'hold' ? '#FF9A5C' : '#5FE1FF')) : 'transparent' }));
+    const tick = () => { const c = this.state.t; if (c >= tChk) { this.stopTimer('inv'); this.forceUpdate(); return; } this.setState({ t: c + 1 }); };
+    const running = !!this.timers.inv;
+    const phaseLabel = t === 0 ? 'IDLE' : (t < tRead ? 'READING ' + Math.max(0, t - 1) + '/' + L : (t < tChk ? 'CHECKING' : (!s.decision ? 'WAITING FOR YOU' : (s.decision === 'approve' ? 'POSTED' : 'HELD'))));
+    let invStatus = 'Choose an invoice, then press Process.';
+    if (t === 1) invStatus = 'Invoice email received with ' + iv.no + '.pdf attached.';
+    else if (t > 1 && t < tRead) invStatus = 'Reading line ' + (t - 1) + ' of ' + L + '…';
+    else if (t >= tRead && t < tChk) invStatus = 'Running checks…';
+    else if (awaiting) invStatus = issues ? issues + ' issue' + (issues > 1 ? 's' : '') + ' found. Nothing has been entered.' : 'All checks passed. Waiting for your approval.';
+    else if (s.decision === 'approve') invStatus = 'Done. Your only step was one approval.';
+    else if (s.decision === 'hold') invStatus = 'Held. A polite query is drafted for the supplier; the bill is not entered.';
+    const email = iv.dup ? 'Kia ora,\nWe have received invoice ' + iv.no + ' again. It was already entered on 18 Nov 2026, so we have not entered it a second time. Please let us know if this is a new invoice.\nNgā mihi'
+      : 'Kia ora,\nInvoice ' + iv.no + ' shows GST of ' + money(gstStated) + ', but 15% of the subtotal ' + money(sub) + ' is ' + money(gstExp) + '. Could you please send a corrected invoice?\nNgā mihi';
+    const invoices = INV.map((x, i) => ({ label: x.label, pressed: i === s.inv ? 'true' : 'false', pick: () => { this.stopTimer('inv'); this.setState({ inv: i, t: 0, decision: null }); } }));
+    // ---------- Stock lab ----------
+    const ITEMS = [
+      ['Milk 2L', 'Southern Dairy', 40, 14, 12, 1, 12, 3.20], ['White bread', 'Bakehouse Ltd', 30, 10, 8, 1, 10, 2.10],
+      ['Eggs (dozen)', 'Farm Fresh Eggs', 24, 5, 6, 2, 12, 6.50], ['Cola 1.5L', 'Drinks Co', 60, 9, 18, 3, 12, 1.90],
+      ['Energy drink 500ml', 'Drinks Co', 48, 6, 12, 3, 24, 2.40], ['Bananas (kg)', 'Fresh Produce Co', 25, 6, 5, 1, 13, 2.30],
+      ['Oat milk 1L', 'Southern Dairy', 10, 2.5, 6, 2, 6, 2.80], ['Chips 150g', 'Snack Co', 36, 4, 10, 4, 18, 1.60]
+    ];
+    const MODES = [['Quiet week', 0.7], ['Normal', 1], ['Busy weekend', 1.5]];
+    const DAYS = ['Mon (today)', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+    const mult = MODES[s.mode][1], day = s.day;
+    const rows = ITEMS.map(it => { const [name, sup, start, rate, min, lead, cs, cost] = it; const rt = rate * mult;
+      const oh = Math.max(0, Math.round(start - rt * day)); const rop = Math.ceil(rt * lead) + min;
+      const cover = rt > 0 ? oh / rt : 99; const flag = oh <= rop; const out = oh === 0;
+      const need = flag ? Math.max(0, rt * (lead + 7) + min - oh) : 0; const qty = flag ? Math.ceil(need / cs) * cs : 0;
+      return { name, supplier: sup + ' (sample)', sup, oh, rop, cover, flag, out, qty, cost, rt, start }; });
+    const flagged = rows.filter(r => r.flag), outs = rows.filter(r => r.out);
+    const groups = {}; flagged.forEach(r => { (groups[r.sup] = groups[r.sup] || []).push(r); });
+    const orderVal = flagged.reduce((a, r) => a + r.qty * r.cost, 0);
+    const stkRows = rows.map(r => ({ name: r.name, supplier: r.supplier, onHand: String(r.oh), rate: (Math.round(r.rt * 10) / 10).toString(), rop: String(r.rop),
+      cover: r.cover >= 99 ? '–' : (Math.round(r.cover * 10) / 10) + ' d', status: r.out ? 'OUT' : (r.flag ? 'REORDER' : 'OK'), stC: r.out ? '#FF6B6B' : (r.flag ? '#FF9A5C' : '#5FE1FF'),
+      suggest: r.flag ? '+' + r.qty : '–', cls: r.flag ? 'flag' : '', barW: Math.min(100, Math.round(r.oh / r.start * 100)) + '%', barC: r.out ? '#FF6B6B' : (r.flag ? 'linear-gradient(90deg,#FF9A5C,#FFC46B)' : 'linear-gradient(90deg,#5FE1FF,#9B7BFF)') }));
+    const stkOrders = Object.keys(groups).map(k => ({ supplier: k + ' (sample)', lines: groups[k].map(r => r.name + ' × ' + r.qty).join('\n'),
+      value: money(groups[k].reduce((a, r) => a + r.qty * r.cost, 0)), state: s.sent ? 'SENT (SIMULATION)' : 'AWAITING APPROVAL', border: s.sent ? '#5FE1FF' : '#2A3A4E' }));
+    const changed = (patch) => this.setState(Object.assign({ ordered: false, sent: false }, patch));
+    let stkStatus = flagged.length ? flagged.length + ' line' + (flagged.length > 1 ? 's' : '') + ' at or below the reorder point. Press "Draft orders".' : 'All lines are above their reorder points.';
+    if (s.ordered && !s.sent) stkStatus = stkOrders.length + ' draft order' + (stkOrders.length > 1 ? 's' : '') + ' ready, grouped by supplier. Approve to send.';
+    if (s.sent) stkStatus = 'Approved. ' + stkOrders.length + ' order' + (stkOrders.length > 1 ? 's' : '') + ' emailed to suppliers (simulation).';
+    // ---------- Review lab ----------
+    const RV = [
+      { name: 'Sam (sample)', first: 'Sam', stars: '★★★★☆', n: 4, text: 'Friendly staff, but out of oat milk again.', tags: 'MIXED · STAFF · STOCK', tagC: '#FFC46B' },
+      { name: 'Hana (sample)', first: 'Hana', stars: '★★★★★', n: 5, text: 'Always clean and the café coffee is great. Love the early opening!', tags: 'POSITIVE · CAFÉ · HOURS', tagC: '#5FE1FF' },
+      { name: 'Tom (sample)', first: 'Tom', stars: '★★☆☆☆', n: 2, text: 'Waited ages at the checkout on Saturday, only one till open.', tags: 'NEGATIVE · QUEUE', tagC: '#FF6B6B' } ];
+    const TONES = ['Warm', 'Professional', 'Brief'];
+    const TPL = [
+      [ 'Kia ora Sam, thank you for the kind words about our team! Sorry we ran out of oat milk again. We have increased our weekly order, so it should be on the shelf from now on. See you soon!',
+        'Hi Sam, thank you for your feedback and for recognising our staff. We apologise for the oat milk shortage and have increased our weekly order to keep it in stock.',
+        'Thanks Sam! Sorry about the oat milk, we have upped our weekly order.' ],
+      [ 'Kia ora Hana, thank you so much! The team will be thrilled to hear you are enjoying the café coffee and the early opening. We look forward to seeing you again soon.',
+        'Hi Hana, thank you for your review. We are pleased you enjoy the café and our opening hours, and we appreciate your support.',
+        'Thanks so much, Hana. See you at the café soon!' ],
+      [ 'Kia ora Tom, we are really sorry about the wait on Saturday. That is not the experience we want for you. We are adding a second checkout at our busiest times. Please ask for the duty manager on your next visit so we can make it right.',
+        'Hi Tom, thank you for letting us know, and we apologise for the delay at the checkout. We are reviewing our Saturday staffing. Please contact the store manager directly if you would like to discuss this further.',
+        'Sorry for the wait, Tom. We are adding staff at busy times. Thanks for telling us.' ] ];
+    const rvc = RV[s.rv], full = TPL[s.rv][s.tone];
+    const typing = s.typed >= 0 && s.typed < full.length && s.edit === null;
+    const editable = !typing && (s.typed >= full.length || s.edit !== null);
+    const text = s.edit !== null ? s.edit : (s.typed >= 0 ? full.slice(0, s.typed) : '');
+    const neg = rvc.n <= 3;
+    const C = [
+      { label: 'Uses the customer\'s first name', ok: text.indexOf(rvc.first) >= 0 },
+      { label: neg ? 'Apologises and offers a next step' : 'Thanks the customer', ok: neg ? (/sorry|apologi/i.test(text) && /contact|ask for|reviewing|adding|let us know|call us|get in touch/i.test(text)) : /thank/i.test(text) },
+      { label: 'No refunds, discounts or freebies promised without your say-so', ok: !/refund|discount|\bfree(bie)?s?\b|voucher|complimentary|on the house/i.test(text) },
+      { label: 'Short enough to read on a phone (under 500 characters)', ok: text.length > 0 && text.length < 500 } ];
+    const rvChecks = C.map(c => ({ label: c.label, icon: text ? (c.ok ? '✓' : '!') : '·', color: text ? (c.ok ? '#5FE1FF' : '#FF9A5C') : '#2A3A4E', tc: text ? '#EEF4FA' : '#8A98AB' }));
+    const allOk = text && C.every(c => c.ok);
+    const startType = () => { this.stopTimer('type');
+      if (this.reduce) { this.setState({ typed: full.length, edit: null, posted: false }); return; }
+      this.setState({ typed: 0, edit: null, posted: false });
+      this.timers.type = setInterval(() => { const n = this.state.typed + 4; if (n >= full.length) { this.stopTimer('type'); this.setState({ typed: full.length }); } else this.setState({ typed: n }); }, 24); };
+    const rvPick = (patch) => { this.stopTimer('type'); this.setState(Object.assign({ typed: -1, edit: null, posted: false }, patch)); };
+    let rvStatus = 'Choose a review and a tone, then press "Draft reply".';
+    if (typing) rvStatus = 'Drafting a reply in a ' + TONES[s.tone].toLowerCase() + ' tone…';
+    else if (s.posted) rvStatus = 'Approved. Reply posted (simulation). Your only step was one approval.';
+    else if (editable) rvStatus = allOk ? 'Draft ready. Edit anything you like, then approve.' : 'Check the flagged items before approving.';
+    // ---------- Roster lab ----------
+    const STAFF = [['Aroha', 26.50], ['Ben', 24.50], ['Priya', 27.00], ['Sione', 24.00], ['Lily', 23.95]];
+    const SH = { O: { t: 'OFF', h: 0, bg: 'transparent', fg: '#4A5868', bc: '#1C2836', d: 'Off' },
+      E: { t: 'E 6–2', h: 8, s: 6, e: 14, bg: 'rgba(95,225,255,.16)', fg: '#5FE1FF', bc: 'rgba(95,225,255,.5)', d: 'Early, 6am to 2pm' },
+      L: { t: 'L 2–10', h: 8, s: 14, e: 22, bg: 'rgba(155,123,255,.18)', fg: '#B9A3FF', bc: 'rgba(155,123,255,.55)', d: 'Late, 2pm to 10pm' },
+      M: { t: 'M 10–4', h: 6, s: 10, e: 16, bg: 'rgba(255,154,92,.14)', fg: '#FFB27A', bc: 'rgba(255,154,92,.5)', d: 'Mid, 10am to 4pm' } };
+    const ORDER = ['O', 'E', 'L', 'M'];
+    const BASE = ['EEOEEEO', 'LLLOLLO', 'OEEEOLE', 'LOLLOOO', 'MMOMMEE'];
+    const grid = s.grid || BASE.map(r => r.split(''));
+    const DN = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+    const DL = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+    const warn = [], badCell = {};
+    const hrs = grid.map(r => r.reduce((a, k) => a + SH[k].h, 0));
+    const cost = grid.map((r, i) => hrs[i] * STAFF[i][1]);
+    const gapDay = {};
+    for (let dd = 0; dd < 7; dd++) { const col = grid.map(r => r[dd]);
+      if (!col.includes('E')) { warn.push({ t: DL[dd] + ' has no opening (early) shift', c: '#FF6B6B' }); gapDay[dd] = 1; }
+      if (!col.includes('L')) { warn.push({ t: DL[dd] + ' has no closing (late) shift', c: '#FF6B6B' }); gapDay[dd] = 1; } }
+    grid.forEach((r, i) => { if (hrs[i] > 40) warn.push({ t: STAFF[i][0] + ' is rostered ' + hrs[i] + ' hours, over 40 contracted hours', c: '#FF9A5C' });
+      for (let dd = 0; dd < 6; dd++) { const a = SH[r[dd]], b2 = SH[r[dd + 1]]; if (a.h && b2.h && (24 - a.e + b2.s) < 11) { warn.push({ t: STAFF[i][0] + ': only ' + (24 - a.e + b2.s) + ' hours rest between ' + DN[dd] + ' and ' + DN[dd + 1], c: '#FF9A5C' }); badCell[i + '-' + (dd + 1)] = 1; } } });
+    const totalH = hrs.reduce((a, b2) => a + b2, 0), totalC = cost.reduce((a, b2) => a + b2, 0);
+    const setGrid = (g) => this.setState({ grid: g, exported: false });
+    const roRows = grid.map((r, i) => ({ name: STAFF[i][0], rate: money(STAFF[i][1]), hours: String(hrs[i]), hc: hrs[i] > 40 ? '#FF9A5C' : '#EEF4FA', cost: money(cost[i]),
+      cells: r.map((k, dd) => { const sh = SH[k], bad = badCell[i + '-' + dd];
+        return { t: sh.t, bg: sh.bg, fg: sh.fg, bc: bad ? '#FF9A5C' : sh.bc, aria: STAFF[i][0] + ', ' + DL[dd] + ': ' + sh.d + '. Select to change.',
+          cycle: () => { const g = grid.map(x => x.slice()); g[i][dd] = ORDER[(ORDER.indexOf(k) + 1) % 4]; this.setState({ swap: 0 }); setGrid(g); } }; }) }));
+    // swap: Aroha can't work Saturday (index 5)
+    const SAT = 5, A = 0;
+    const cands = STAFF.map((st, i) => i).filter(i => i !== A && grid[i][SAT] === 'O').filter(i => hrs[i] + 8 <= 40).filter(i => { const prev = SH[grid[i][SAT - 1]], next = SH[grid[i][SAT + 1]];
+      const okPrev = !prev.h || (24 - prev.e + 6) >= 11, okNext = !next.h || (24 - 14 + next.s) >= 11; return okPrev && okNext; });
+    const pick = cands.length ? cands[0] : -1;
+    let roSwapText = 'Press the button to simulate a staff member asking to swap a shift.';
+    if (s.swap === 1) roSwapText = grid[A][SAT] !== 'E' ? 'Aroha is not rostered early on Saturday any more, so there is nothing to swap. Reset the roster to try again.'
+      : (pick >= 0 ? 'Aroha (sample) cannot work Saturday 6am–2pm. Checked all staff: ' + STAFF[pick][0] + ' is free, stays within 40 hours and gets 11+ hours\' rest. Suggested cover: ' + STAFF[pick][0] + '.' : 'Aroha cannot work Saturday 6am–2pm. Nobody is free without breaking the 40-hour or rest rules, so this needs your decision.');
+    if (s.swap === 2) roSwapText = 'Swap approved. ' + (s.swapTo || '') + ' now covers Saturday 6am–2pm and both staff are notified (simulation).';
+    const roStatus = s.exported ? 'Timesheet ready for payroll (simulation): ' + STAFF.length + ' staff, ' + totalH + ' hours, ' + money(totalC) + ' before KiwiSaver and other on-costs.' + (warn.length ? ' Note: ' + warn.length + ' warning' + (warn.length > 1 ? 's' : '') + ' still open.' : '')
+      : (warn.length ? warn.length + ' warning' + (warn.length > 1 ? 's' : '') + ' to look at. Tap shifts to fix them.' : 'No warnings. The roster covers every day.');
+
+    // ---------- AXIOM chat ----------
+    const INTENTS = [
+      { k: /hello|hi\b|kia ora|who are you|what are you/i, a: 'Kia ora! I am AXIOM-01, an assistant that runs on this computer. In this preview I can talk about the sample store: sales, stock, invoices, the roster or a staff notice.' },
+      { k: /sold|sales|best|top|selling/i, a: 'Yesterday\'s top sellers (sample data): Milk 2L, 41 units. White bread, 28. Bananas, 19 kg. Café coffee was busiest between 7 and 9am.' },
+      { k: /reorder|stock|order|low|run out/i, a: 'Oat milk 1L is at its reorder point: 10 on hand, reorder at 11. I suggest 24 units (4 cases) from Southern Dairy, about $67 excluding GST. Shall I draft the order for your approval? Nothing is sent in this demo.' },
+      { k: /invoice|bill|xero|gst|supplier/i, a: 'Three supplier invoices this week (sample):\n• Fresh Produce Co INV-2041, $285.55: all checks passed, ready to approve.\n• Bakehouse Ltd BH-5512: GST shows $30.00, but 15% should be $36.00. Held.\n• Drinks Co DC-0907: a duplicate of a bill already entered. Held.' },
+      { k: /roster|shift|swap|saturday|cover|staff/i, a: 'Saturday cover: Aroha cannot work 6am to 2pm. Sione is free, stays within 40 hours and gets more than 11 hours\' rest, so he is the best fit. Want me to send him the request once you approve?' },
+      { k: /notice|message|team|announce|write|draft/i, a: 'Here is a draft staff notice:\n"Kia ora team, Saturday is our busy weekend. Two checkouts open from 10am to 2pm, and please restock chilled drinks before 9am. Thanks for your mahi!"\nEdit anything you like before it goes out.' },
+      { k: /online|internet|jarvis|voice|cloud/i, a: 'Online mode is optional and off by default. When you switch it on, I can use a third-party AI service for things like voice or the latest information. I always tell you before anything leaves this computer.' },
+      { k: /privacy|private|data|safe|secure|offline/i, a: 'In offline mode I do not use the internet at all. Your questions, files and answers stay on this computer, protected by your PIN or fingerprint sign-in.' },
+      { k: /price|cost|how much|buy/i, a: 'AXIOM-01 starts from $1,000 for a standard setup on one suitable computer. Extras like reading your documents, email connections or online voice are quoted separately after a free AI time audit.' } ];
+    const FALLBACK = 'In this preview I can answer questions about the sample store: sales, stock, invoices, the roster, a staff notice, privacy or pricing. Installed at your business, I would work from your own files.';
+    const CHIPS = ['What sold best yesterday?', 'What should I reorder?', 'Any problems with invoices?', 'Who can cover Saturday?', 'Draft a staff notice', 'Is my data private?'];
+    const ask = (q) => { if (this.state.axTyping) return; const text = String(q || '').trim().slice(0, 200); if (!text) return;
+      const hit = INTENTS.find(x => x.k.test(text)); const full = (this.state.online ? '(Online mode, demo) ' : '') + (hit ? hit.a : FALLBACK);
+      this.stopTimer('ax'); this.setState({ ax: this.state.ax.concat([{ who: 'you', text }]), axDraft: '', axTyping: { full, n: 0 } });
+      const startAt = Date.now() + (this.reduce ? 0 : 650);
+      this.timers.ax = setInterval(() => { if (Date.now() < startAt) return; const tp = this.state.axTyping; if (!tp) { this.stopTimer('ax'); return; }
+        const n = this.reduce ? tp.full.length : tp.n + 3;
+        if (n >= tp.full.length) { this.stopTimer('ax'); this.setState({ ax: this.state.ax.concat([{ who: 'axiom', text: tp.full }]), axTyping: null }); }
+        else this.setState({ axTyping: { full: tp.full, n } }); }, 22); };
+    const msgs = s.ax.concat(s.axTyping ? [{ who: 'axiom', text: s.axTyping.n ? s.axTyping.full.slice(0, s.axTyping.n) : '…', live: true }] : []);
+    const axMsgs = (msgs.length ? msgs : [{ who: 'axiom', text: 'Kia ora. I am AXIOM-01, running offline. Ask me about the sample store.' }]).map(m => m.who === 'you'
+      ? { who: 'YOU', text: m.text, align: 'flex-end', bg: 'rgba(255,154,92,.12)', border: '1px solid rgba(255,154,92,.4)', fg: '#EEF4FA', lc: '#FFB27A' }
+      : { who: 'AXIOM-01', text: m.text, align: 'flex-start', bg: 'rgba(95,225,255,.06)', border: '1px solid rgba(95,225,255,.3)', fg: '#EEF4FA', lc: '#5FE1FF' });
+    // ---------- Vision snapshot ----------
+    const vs = s.vSnap || { tIn: 0, tOut: 0, now: 0, queue: 0, tills: 1, clock: '4:30pm', hour: {}, zone: { Aisles: [0, 0], Chilled: [0, 0], Café: [0, 0], Fresh: [0, 0] }, prompts: [] };
+    const zmax = Math.max(1, ...Object.values(vs.zone).map(z => z[0]));
+    const HRS = [16, 17, 18, 19, 20, 21]; const hmax = Math.max(1, ...HRS.map(h2 => vs.hour[h2] || 0));
+    const vPrompts = vs.prompts.map(p => ({ tag: p.type === 'staff' ? 'STAFF-ONLY AREA' : (p.type === 'queue' ? 'QUEUE BUILDING' : 'QUEUE CLEAR'), text: p.text,
+      c: p.type === 'staff' ? '#FF6B6B' : '#FF9A5C', bg: p.type === 'staff' ? 'rgba(255,107,107,.06)' : 'rgba(255,154,92,.06)',
+      actLabel: p.type === 'queue' ? 'Open checkout 2' : (p.type === 'close' ? 'Close checkout 2' : 'Team member is checking'),
+      act: () => { const V = this.v; if (p.type === 'queue') { V.tills = 2; V.queueCool = 30; } if (p.type === 'close') { V.tills = 1; V.clearT = 0; } V.prompts = V.prompts.filter(x => x.id !== p.id); this.setState({ vSnap: this.vSnapshot() }); },
+      dismiss: () => { const V = this.v; if (p.type === 'queue') V.queueCool = 30; if (p.type === 'close') V.clearT = 0; V.prompts = V.prompts.filter(x => x.id !== p.id); this.setState({ vSnap: this.vSnapshot() }); } }));
+    return { setRoot: this.setRoot, accent,
+      // axiom
+      setAxCanvas: this.setAxCanvas, setChatBox: this.setChatBox, axMsgs, axChips: CHIPS.map(q => ({ q, ask: () => ask(q) })), axBusy: !!s.axTyping, axBusyStr: s.axTyping ? 'true' : 'false',
+      axDraft: s.axDraft, axType: (e) => this.setState({ axDraft: e.target.value }), axSubmit: (e) => { if (e && e.preventDefault) e.preventDefault(); ask(this.state.axDraft); },
+      axReset: () => { this.stopTimer('ax'); this.setState({ ax: [], axTyping: null, axDraft: '' }); },
+      axMood: s.axTyping ? (s.axTyping.n ? 'HELPFUL' : 'FOCUSED') : 'CALM', axModeShort: s.online ? 'ONLINE' : 'OFFLINE', axNet: s.online ? 'DEMO ONLY' : 'NONE',
+      axSent: s.online ? 'NONE (DEMO)' : '0 BYTES', axState: s.axTyping ? (s.axTyping.n ? 'SPEAKING' : 'THINKING') : 'LISTENING',
+      axModeLabel: s.online ? 'ONLINE MODE (DEMO) // NOTHING IS SENT' : 'OFFLINE MODE // ON THIS COMPUTER', axModeColor: s.online ? '#B9A3FF' : '#5FE1FF',
+      axOnlinePressed: s.online ? 'true' : 'false', axOnlineLabel: s.online ? 'Online mode: on' : 'Online mode: off',
+      axToggleOnline: () => { if (this.state.online) this.setState({ online: false, axConfirm: false }); else this.setState({ axConfirm: true }); },
+      axConfirm: s.axConfirm, axOnlineYes: () => this.setState({ online: true, axConfirm: false }), axOnlineNo: () => this.setState({ axConfirm: false }),
+      // vision
+      setVCanvas: this.setVCanvas, vClock: vs.clock,
+      vKpis: [ { label: 'IN STORE NOW', value: String(vs.now), color: '#EEF4FA' }, { label: 'QUEUE', value: String(vs.queue), color: vs.queue >= 4 ? '#FF9A5C' : '#5FE1FF' },
+        { label: 'DOOR IN', value: String(vs.tIn), color: '#EEF4FA' }, { label: 'DOOR OUT', value: String(vs.tOut), color: '#EEF4FA' } ],
+      vZones: Object.keys(vs.zone).map(k => ({ name: k, w: Math.round(vs.zone[k][0] / zmax * 100) + '%', avg: vs.zone[k][0] ? Math.round(vs.zone[k][1] / vs.zone[k][0]) + ' min' : '–' })),
+      vHours: HRS.map(h2 => ({ t: (h2 > 12 ? h2 - 12 : h2) + 'pm', n: String(vs.hour[h2] || 0), hgt: Math.round((vs.hour[h2] || 0) / hmax * 46) + 'px', c: vs.hour[h2] === hmax && hmax > 1 ? '#FF9A5C' : '#5FE1FF' })),
+      vPrompts, vNoPrompts: vPrompts.length === 0,
+      vTraffic: ['Quiet', 'Normal', 'Rush'].map((l, i) => ({ label: l, pressed: s.vTraffic === i ? 'true' : 'false', pick: () => this.setState({ vTraffic: i }) })),
+      vFastPressed: s.vFast ? 'true' : 'false', vToggleFast: () => this.setState({ vFast: !this.state.vFast }),
+      vHeatPressed: s.vHeat ? 'true' : 'false', vToggleHeat: () => this.setState({ vHeat: !this.state.vHeat }),
+      vPlayLabel: s.vPlay ? 'Pause' : 'Play', vTogglePlay: () => this.setState({ vPlay: !this.state.vPlay }),
+      vReset: () => { const V = this.v; V.agents = []; V.tIn = 0; V.tOut = 0; V.simMin = 16 * 60 + 30; V.heat.fill(0); V.hour = {}; Object.keys(V.zone).forEach(k => V.zone[k] = [0, 0]); V.tills = 1; V.prompts = []; V.acc = 0; V.clearT = 0; V.queueCool = 0; this.setState({ vSnap: this.vSnapshot() }); },
+      // review
+      rvList: RV.map((r, i) => ({ name: r.name, stars: r.stars, text: r.text, tags: r.tags, tagC: r.tagC, pressed: i === s.rv ? 'true' : 'false',
+        bg: i === s.rv ? 'rgba(95,225,255,.08)' : '#05080E', border: i === s.rv ? '1px solid #5FE1FF' : '1px solid #1C2836', pick: () => rvPick({ rv: i }) })),
+      rvTones: TONES.map((t, i) => ({ label: t, pressed: i === s.tone ? 'true' : 'false', pick: () => rvPick({ tone: i }) })),
+      rvTyping: typing, rvEditable: editable, rvIdle: s.typed < 0 && s.edit === null, rvShown: text, rvText: text, rvChars: String(text.length),
+      rvEdit: (e) => this.setState({ edit: e.target.value, posted: false }), rvChecks,
+      rvDraft: startType, rvDraftDisabled: typing, rvDraftLabel: s.typed < 0 && s.edit === null ? 'Draft reply' : 'Redraft',
+      rvPost: () => { const dn = this.state.done.includes(s.rv) ? this.state.done : this.state.done.concat([s.rv]); this.setState({ posted: true, done: dn }); },
+      rvPostDisabled: !editable || !allOk || s.posted, rvPosted: s.posted, rvCur: { name: rvc.name, stars: rvc.stars, text: rvc.text },
+      rvReset: () => { this.stopTimer('type'); this.setState({ rv: 0, tone: 0, typed: -1, edit: null, posted: false, done: [] }); },
+      rvUnanswered: String(RV.length - s.done.length), rvStatus,
+      // roster
+      roLegend: ['E', 'L', 'M', 'O'].map(k => ({ t: SH[k].d, c: k === 'O' ? '#2A3A4E' : SH[k].fg })),
+      roDays: DN.map((t, i) => ({ t, c: gapDay[i] ? '#FF6B6B' : '#8A98AB' })), roRows,
+      roKpis: [ { label: 'TOTAL HOURS', value: String(totalH), color: '#EEF4FA' }, { label: 'WAGE COST', value: money(totalC), color: '#EEF4FA' },
+        { label: 'WARNINGS', value: String(warn.length), color: warn.length ? '#FF9A5C' : '#5FE1FF' }, { label: 'DAYS COVERED', value: (7 - Object.keys(gapDay).length) + '/7', color: Object.keys(gapDay).length ? '#FF6B6B' : '#5FE1FF' } ],
+      roWarn: warn.length ? warn.map(w => ({ text: w.t, icon: '!', color: w.c })) : [{ text: 'No warnings', icon: '✓', color: '#5FE1FF' }],
+      roSwapText, roRequest: () => this.setState({ swap: 1 }), roRequestDisabled: s.swap === 1,
+      roApprove: () => { if (pick < 0 || grid[A][SAT] !== 'E') return; const g = grid.map(x => x.slice()); g[A][SAT] = 'O'; g[pick][SAT] = 'E'; this.setState({ grid: g, swap: 2, swapTo: STAFF[pick][0], exported: false }); },
+      roApproveDisabled: !(s.swap === 1 && pick >= 0 && grid[A][SAT] === 'E'),
+      roExport: () => this.setState({ exported: true }), roReset: () => this.setState({ grid: null, swap: 0, exported: false }), roStatus,
+      // invoice
+      inv: { supplier: iv.supplier, gstNo: iv.gstNo, no: iv.no, date: iv.date, due: iv.due, subTxt: money(sub), gstTxt: money(gstStated), totalTxt: money(total) },
+      invoices, invLines, invChecks, invStages, invPhaseLabel: phaseLabel, invScanning: t >= 1 && t < tRead && !this.reduce,
+      invReadTxt: t >= tRead ? iv.supplier.replace(' (sample)', '').toUpperCase() + ' · ' + iv.no + ' · ' + L + ' LINES · ' + money(total) : (t > 1 ? 'READING ' + (t - 1) + '/' + L : 'NOTHING YET'),
+      invAwaiting: awaiting, invAwaitColor: issues ? '#FF9A5C' : '#5FE1FF',
+      invAwaitTitle: issues ? 'Held for your review' : 'Ready to enter in Xero',
+      invAwaitText: issues ? 'We found ' + issues + ' issue' + (issues > 1 ? 's' : '') + ' above. The bill will not be entered unless you choose to.' : 'Supplier, lines, GST and duplicate checks all passed. One tap creates the draft bill.',
+      invApproveLabel: issues ? 'Enter anyway' : 'Approve', invHoldLabel: issues ? 'Draft email to supplier' : 'Hold',
+      invApprove: () => this.setState({ decision: 'approve' }), invHold: () => this.setState({ decision: 'hold' }),
+      invBillDone: s.decision === 'approve', invHeldDone: s.decision === 'hold', invEmail: email,
+      invRunLabel: running ? 'Processing…' : (t === 0 ? 'Process invoice' : (s.decision ? 'Process again' : 'Continue')),
+      invRunDisabled: running || awaiting, invStepDisabled: running || awaiting || !!s.decision,
+      invRun: () => { if (this.timers.inv || awaiting) return; if (s.decision || t === 0) this.setState({ t: 1, decision: null }); this.timers.inv = setInterval(tick, this.reduce ? 300 : 650); this.forceUpdate(); },
+      invStep: () => { this.stopTimer('inv'); if (t < tChk) this.setState({ t: t + 1 }); },
+      invReset: () => { this.stopTimer('inv'); this.setState({ t: 0, decision: null }); },
+      invStatus,
+      // stock
+      stkDay: day, stkDayLabel: DAYS[day] + (day ? ' · ' + day + (day > 1 ? ' days' : ' day') + ' with no deliveries' : ''), stkSetDay: (e) => changed({ day: Number(e.target.value) || 0 }),
+      stkModes: MODES.map((m, i) => ({ label: m[0] + (m[1] !== 1 ? ' ×' + m[1] : ''), pressed: i === s.mode ? 'true' : 'false', pick: () => changed({ mode: i }) })),
+      stkKpis: [
+        { label: 'LINES CHECKED', value: String(rows.length), color: '#EEF4FA' },
+        { label: 'TO REORDER', value: String(flagged.length), color: flagged.length ? '#FF9A5C' : '#5FE1FF' },
+        { label: 'OUT OF STOCK', value: String(outs.length), color: outs.length ? '#FF6B6B' : '#5FE1FF' },
+        { label: 'DRAFT ORDER VALUE', value: money(orderVal), color: '#EEF4FA' } ],
+      stkRows, stkOrders, stkHasOrders: s.ordered && stkOrders.length > 0,
+      stkGenDisabled: flagged.length === 0 || s.ordered,
+      stkGenerate: () => this.setState({ ordered: true, sent: false }),
+      stkApprove: () => this.setState({ sent: true }), stkApproveDisabled: s.sent,
+      stkApproveLabel: s.sent ? 'Sent' : 'Approve and send all',
+      stkReset: () => this.setState({ day: 0, mode: 1, ordered: false, sent: false }),
+      stkStatus
+    };
+  }
+}
+</script>
+<noscript><p style="font-family:sans-serif;color:#EEF4FA;background:#05080E;padding:24px">Axiom Retail needs JavaScript for this page. Call +64 22 544 4799 or email hello@axiomretail.co.nz.</p></noscript><script src="rt/preact.js"></script><script src="rt/dcrt.js"></script></body>
+</html>

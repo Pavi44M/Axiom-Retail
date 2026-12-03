@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Axiom Retail | AI automation for NZ retailers</title><meta name="description" content="Axiom Retail sets up AI automations for New Zealand dairies, superettes, liquor stores and independent shops: invoices, stock, rosters and reviews. Fixed prices, free AI time audit."><link rel="canonical" href="https://axiomretail.co.nz/"><meta name="theme-color" content="#05080E"><meta property="og:type" content="website"><meta property="og:site_name" content="Axiom Retail"><meta property="og:title" content="Axiom Retail | AI automation for NZ retailers"><meta property="og:description" content="Axiom Retail sets up AI automations for New Zealand dairies, superettes, liquor stores and independent shops: invoices, stock, rosters and reviews. Fixed prices, free AI time audit."><meta property="og:url" content="https://axiomretail.co.nz/"><meta property="og:image" content="https://axiomretail.co.nz/og-image.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05080E}
+.hud{position:relative;background:linear-gradient(165deg,rgba(18,28,42,.82),rgba(12,19,30,.62)) !important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}.glassy{}
+.stage{background:radial-gradient(ellipse at 50% 45%, #1C130D 0%, #0A1220 45%, #05080E 75%) !important;backdrop-filter:none !important}
+.grad{color:#EEF4FA}@supports ((-webkit-background-clip:text) or (background-clip:text)){.grad{background:linear-gradient(100deg,#5FE1FF 0%,#9B7BFF 55%,#FF9A5C 100%);-webkit-background-clip:text;background-clip:text;color:transparent}}.hud::before,.hud::after{content:'';position:absolute;width:14px;height:14px;border-color:#5FE1FF;opacity:.75;pointer-events:none}.hud::before{top:-1px;left:-1px;border-top:2px solid;border-left:2px solid}.hud::after{bottom:-1px;right:-1px;border-bottom:2px solid;border-right:2px solid}
+.grid-bg{background-image:linear-gradient(rgba(95,225,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(95,225,255,.05) 1px,transparent 1px);background-size:48px 48px}
+@keyframes glowpulse{0%,100%{box-shadow:0 0 0 0 rgba(255,154,92,0)}50%{box-shadow:0 0 24px 2px rgba(255,154,92,.35)}}
+.cta{animation:glowpulse 3.2s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.cta{animation:none}}
+a{color:#FF9A5C}a:hover{color:#FFC59E}
+h1,h2,h3{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+.tab{position:relative}.tab::after{content:'';position:absolute;left:4px;right:4px;bottom:6px;height:2px;background:linear-gradient(90deg,#5FE1FF,#9B7BFF);transform:scaleX(0);transform-origin:left;transition:transform .25s ease;box-shadow:0 0 8px #5FE1FF}.tab:hover::after,.tab:focus-visible::after{transform:scaleX(1)}.tab:hover{color:#5FE1FF !important}
+.tile{transition:translate .25s ease,box-shadow .25s ease;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(95,225,255,.10),transparent 60%),linear-gradient(165deg,rgba(18,28,42,.82),rgba(12,19,30,.62)) !important}.tile:hover{translate:0 -4px;box-shadow:0 0 0 1px rgba(95,225,255,.25),0 14px 40px -14px rgba(95,225,255,.45)}
+.js-reveal .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.js-reveal .tile.reveal{transition:opacity .6s ease,transform .6s ease,translate .25s ease,box-shadow .25s ease}.js-reveal .reveal.in{opacity:1;transform:none}
+.live{display:inline-flex;align-items:center;gap:6px;font:700 11px 'JetBrains Mono',monospace;letter-spacing:.14em;color:#5FE1FF}.live::before{content:'';width:7px;height:7px;border-radius:50%;background:#5FE1FF;box-shadow:0 0 8px #5FE1FF;animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+.flow{position:relative;height:2px;background:linear-gradient(90deg,rgba(95,225,255,.3),rgba(155,123,255,.3),rgba(255,154,92,.3))}.packet{position:absolute;top:-3px;left:0;width:8px;height:8px;border-radius:50%;background:#5FE1FF;box-shadow:0 0 10px #5FE1FF;animation:packet 3.6s linear infinite}.p2{animation-delay:1.2s;background:#9B7BFF;box-shadow:0 0 10px #9B7BFF}.p3{animation-delay:2.4s;background:#FF9A5C;box-shadow:0 0 10px #FF9A5C}
+@keyframes packet{from{left:0}to{left:calc(100% - 8px)}}
+.intro{animation:introOut .6s ease 4.4s forwards}@keyframes introOut{to{opacity:0;visibility:hidden}}
+.ring{transform-origin:300px 300px;animation:spin 14s linear infinite}.ring.r2{animation-duration:9s;animation-direction:reverse}.ring.r3{animation-duration:22s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.readout span{display:block;opacity:0;animation:typein .4s ease forwards}.readout span:nth-child(2){animation-delay:.9s}.readout span:nth-child(3){animation-delay:1.8s}.readout span:nth-child(4){animation-delay:2.6s}.readout span:nth-child(5){animation-delay:3.6s}
+@keyframes typein{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+.bar{animation:load 4.3s cubic-bezier(.4,0,.2,1) forwards}@keyframes load{from{width:0}to{width:100%}}
+.wave{stroke-dasharray:6 10;animation:wave 1.2s linear infinite}@keyframes wave{to{stroke-dashoffset:-32}}
+@media (prefers-reduced-motion: reduce){.ring,.packet,.wave,.live::before,.bar,.intro{animation:none}.tile,.tab::after{transition:none}}
+.mini span{display:block;opacity:0;animation:mini 6s ease infinite}.mini span:nth-child(2){animation-delay:.8s}.mini span:nth-child(3){animation-delay:1.6s}.mini span:nth-child(4){animation-delay:2.4s;color:#FF9A5C}
+@keyframes mini{0%{opacity:0;transform:translateX(-6px)}8%,80%{opacity:1;transform:none}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){.mini span{animation:none;opacity:1}}
+@media (max-width: 640px){h1{font-size:34px !important}h2{font-size:26px !important}section{padding-top:40px !important;padding-bottom:40px !important}}
+
+.shot { position: relative; overflow: hidden; background: #05080E; }
+.shot img { display: block; width: 100%; height: auto; }
+.shot::after { content: ""; position: absolute; left: 0; right: 0; height: 30%; top: -30%; background: linear-gradient(180deg, transparent, rgba(95,225,255,0.10), transparent); animation: scanDown 5.5s linear infinite; pointer-events: none; }
+@keyframes scanDown { to { top: 110%; } }
+@media (prefers-reduced-motion: reduce) { .shot::after { animation: none; display: none; } }
+
+.cd{position:fixed;inset:0;z-index:60;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#101a2e 0%,#05080E 72%);color:#EEF4FA;touch-action:manipulation}
+.cd canvas{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
+.cd .hudl{position:absolute;font:700 11px 'JetBrains Mono',monospace;letter-spacing:.18em;color:#8A98AB;pointer-events:none}
+.cd .hudl b{color:#EEF4FA;font-weight:700}
+.cd .lbls{position:absolute;left:50%;transform:translateX(-50%);display:flex;justify-content:space-between;font:700 11px 'JetBrains Mono',monospace;letter-spacing:.3em;color:#5FE1FF;pointer-events:none}
+.cd .cdcta{position:absolute;left:50%;transform:translateX(-50%);bottom:28px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;width:min(92vw,720px)}
+.cd .cdcta a{color:#05080E;background:#FF9A5C;text-decoration:none;padding:12px 20px;border-radius:8px;font:600 15px 'Plus Jakarta Sans',sans-serif;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center}
+.cd .cdcta button{background:transparent;color:#EEF4FA;border:1px solid #5FE1FF;padding:12px 18px;border-radius:8px;font:600 14px 'Plus Jakarta Sans',sans-serif;min-height:44px;cursor:pointer}
+.cd .seq{position:absolute;left:22px;bottom:24px;width:300px;font:700 11px 'JetBrains Mono',monospace;letter-spacing:.12em;color:#8A98AB;display:flex;flex-direction:column;gap:7px;pointer-events:none;background:rgba(5,8,14,.55);border:1px solid #1C2836;border-radius:10px;padding:12px 14px}
+.cd .seq b{color:#5FE1FF;font-weight:700}
+@media (max-width:1100px){.cd .seq{display:none}}
+.cd .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.cd .golive{position:absolute;left:50%;top:calc(50% + min(19vw,150px));transform:translateX(-50%);font:800 clamp(22px,4vw,44px) 'Plus Jakarta Sans',sans-serif;letter-spacing:.32em;color:#EEF4FA;text-shadow:0 0 24px rgba(95,225,255,.8);animation:liveIn .9s ease both;white-space:nowrap}
+@keyframes liveIn{from{opacity:0;letter-spacing:.9em;filter:blur(8px)}to{opacity:1;letter-spacing:.32em;filter:blur(0)}}
+.cd.out{animation:cdOut .9s ease forwards}@keyframes cdOut{to{opacity:0;visibility:hidden}}
+.cd .pring{transition:stroke-dashoffset .9s linear}
+.cd .static{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:700 clamp(48px,12vw,140px) 'JetBrains Mono',monospace;letter-spacing:.06em}
+@media (max-width:640px){.cd .hudl.r{display:none}.cd .lbls{letter-spacing:.18em}}
+@media (prefers-reduced-motion: reduce){.cd .golive{animation:none}.cd.out{animation:none;display:none}}
+</style>
+</helmet>
+<div ref="{{setRoot}}" style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #EEF4FA; background: #05080E; line-height: 1.5">
+<sc-if value="{{cdOn}}" hint-placeholder-val="{{ false }}">
+<div class="{{cdClass}}" role="region" aria-label="Axiom Retail launch countdown">
+<canvas ref="{{setCdCanvas}}" aria-hidden="true" onClick="{{cdPulse}}"></canvas>
+<svg aria-hidden="true" viewBox="0 0 600 600" style="position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%); width: min(92vmin, 760px); height: min(92vmin, 760px); pointer-events: none">
+<g class="ring"><circle cx="300" cy="300" r="286" fill="none" stroke="#5FE1FF" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="2 10"></circle></g>
+<g class="ring r2"><circle cx="300" cy="300" r="262" fill="none" stroke="#9B7BFF" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="60 30 10 30"></circle></g>
+<circle class="pring" cx="300" cy="300" r="274" fill="none" stroke="{{cdRingColor}}" stroke-width="3" stroke-linecap="round" stroke-dasharray="1721.6" stroke-dashoffset="{{cdRingOffset}}" transform="rotate(-90 300 300)"></circle>
+<g class="ring r3"><circle cx="300" cy="300" r="296" fill="none" stroke="#FF9A5C" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="120 400"></circle></g>
+</svg>
+<div class="hudl" style="left: 22px; top: 20px; line-height: 2">AR.Ai · LAUNCH SEQUENCE<br><b>{{cdPhaseLabel}}</b></div>
+<div class="hudl r" style="right: 22px; top: 20px; line-height: 2; text-align: right">GO LIVE <b>12:04 AM NZDT</b><br>FRI <b>04.12.2026</b> · AUCKLAND</div>
+<sc-if value="{{cdShowLabels}}" hint-placeholder-val="{{ true }}">
+<div class="lbls" style="top: {{cdLblTop}}; width: {{cdLblWidth}}"><span>{{cdL1}}</span><span>{{cdL2}}</span><span>{{cdL3}}</span></div>
+</sc-if>
+<sc-if value="{{cdStatic}}" hint-placeholder-val="{{ false }}"><div class="static" aria-hidden="true">{{cdText}}</div></sc-if>
+<sc-if value="{{cdLive}}" hint-placeholder-val="{{ false }}"><div class="golive">WE'RE LIVE</div></sc-if>
+<div class="seq" aria-label="Launch sequence"><span style="color: #EEF4FA">LAUNCH SEQUENCE <b>{{cdSeqDone}}/8</b></span>
+<sc-for list="{{cdSeq}}" as="q" hint-placeholder-count="8"><span style="color: {{q.c}}">{{q.icon}} {{q.t}}</span></sc-for>
+</div>
+<p class="sr" aria-live="polite">{{cdSr}}</p>
+<sc-if value="{{cdCountingUi}}" hint-placeholder-val="{{ true }}">
+<div class="cdcta">
+<p style="margin: 0; font-size: 16px; color: #B4C0CE">Axiom Retail goes live at <strong style="color: #EEF4FA">12:04 am on Friday 4 December</strong> (New Zealand time). {{cdLocal}}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center"><a href="contact.html">Get in touch early</a><sc-if value="{{cdPreview}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{cdPlayReveal}}">Preview the launch reveal</button></sc-if></div>
+<span style="font: 700 10px 'JetBrains Mono', monospace; letter-spacing: 0.2em; color: #8A98AB">MOVE TO DISTURB · TAP FOR A PULSE</span>
+</div>
+</sc-if>
+</div>
+</sc-if>
+<sc-if value="{{intro}}" hint-placeholder-val="{{ false }}">
+<div class="intro" style="position: fixed; inset: 0; z-index: 50; background: radial-gradient(ellipse at 50% 50%, #0F1626 0%, #05080E 70%); display: flex; align-items: center; justify-content: center; overflow: hidden">
+<canvas ref="{{setIntroCanvas}}" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"></canvas>
+<svg aria-hidden="true" viewBox="0 0 600 600" style="position: absolute; width: min(86vmin, 640px); height: min(86vmin, 640px); pointer-events: none">
+<g class="ring"><circle cx="300" cy="300" r="270" fill="none" stroke="#5FE1FF" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="2 10"></circle></g>
+<g class="ring r2"><circle cx="300" cy="300" r="240" fill="none" stroke="#9B7BFF" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="60 30 10 30"></circle></g>
+<g class="ring r3"><circle cx="300" cy="300" r="290" fill="none" stroke="#FF9A5C" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="120 400"></circle></g>
+</svg>
+<div class="readout" aria-hidden="true" style="position: absolute; left: 28px; top: 28px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #5FE1FF; line-height: 1.9"><span>AXIOM CORE // OFFLINE BOOT</span><span>PRESENCE: SYNCED</span><span>LINKING RETAIL SIGNALS</span><span>MORPH // AXIOM → AR.Ai</span><span style="color: #FF9A5C">AR.Ai READY</span></div>
+<svg aria-hidden="true" viewBox="0 0 220 60" style="position: absolute; left: 28px; bottom: 34px; width: 220px; height: 60px"><polyline class="wave" points="0,30 20,30 30,12 40,48 50,30 80,30 90,20 100,40 110,30 140,30 150,8 160,52 170,30 220,30" fill="none" stroke="#5FE1FF" stroke-width="1.5"></polyline></svg>
+<svg aria-hidden="true" viewBox="0 0 120 104" style="position: absolute; right: 28px; bottom: 30px; width: 120px; height: 104px"><polygon points="30,2 90,2 118,52 90,102 30,102 2,52" fill="rgba(155,123,255,0.08)" stroke="#9B7BFF" stroke-opacity="0.6"></polygon><text x="60" y="48" text-anchor="middle" fill="#B4C0CE" font-family="JetBrains Mono, monospace" font-size="10">CORE</text><text x="60" y="64" text-anchor="middle" fill="#FF9A5C" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">100%</text></svg>
+<div aria-hidden="true" style="position: absolute; left: 50%; bottom: 40px; transform: translateX(-50%); width: min(60vw, 360px); display: flex; flex-direction: column; gap: 8px; align-items: center"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.3em; color: #8A98AB">ASSEMBLING</span><div style="width: 100%; height: 3px; background: #1C2836; border-radius: 3px; overflow: hidden"><div class="bar" style="height: 100%; width: 0; background: linear-gradient(90deg, #5FE1FF, #9B7BFF, #FF9A5C); box-shadow: 0 0 10px #5FE1FF"></div></div></div>
+<button type="button" onClick="{{skipIntro}}" style="position: absolute; right: 24px; top: 20px; min-height: 44px; padding: 10px 16px; background: transparent; color: #B4C0CE; border: 1px solid #2A3A4E; border-radius: 8px; font: 600 13px 'JetBrains Mono', monospace; letter-spacing: 0.12em; cursor: pointer">SKIP INTRO</button>
+</div>
+</sc-if>
+
+<header style="background: #0C131E; border-bottom: 1px solid #1C2836">
+<nav style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" aria-label="AR.Ai, Axiom Retail, home" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #EEF4FA; min-height: 44px">
+<span style="display: flex; flex-direction: column; line-height: 1.05"><span style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: 0.02em; color: #EEF4FA">AR<span style="color: {{accent}}; text-shadow: 0 0 10px {{accent}}, 0 0 22px {{accent}}">.</span>Ai</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: #8A98AB">Axiom Retail</span></span>
+</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 15px">
+<a class="tab" href="services.html" style="color: #EEF4FA; text-decoration: none; padding: 12px 4px; display: inline-block">Services</a>
+<a class="tab" href="products.html" style="color: #EEF4FA; text-decoration: none; padding: 12px 4px; display: inline-block">Products</a>
+<a class="tab" href="demos.html" style="color: #EEF4FA; text-decoration: none; padding: 12px 4px; display: inline-block">Demos</a>
+<a class="tab" href="pilot.html" style="color: #EEF4FA; text-decoration: none; padding: 12px 4px; display: inline-block">Pilot</a>
+<a class="tab" href="trust.html" style="color: #EEF4FA; text-decoration: none; padding: 12px 4px; display: inline-block">Trust</a>
+<a class="tab" href="about.html" style="color: #EEF4FA; text-decoration: none; padding: 12px 4px; display: inline-block">About</a>
+<a class="cta" href="contact.html" style="background: {{accent}}; color: #05080E; text-decoration: none; padding: 12px 18px; border-radius: 8px; font-weight: 600; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Book a free audit</a>
+</div>
+</nav>
+</header>
+
+<section id="top" class="grid-bg" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 64px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #5FE1FF">AI automation for independent retailers · Auckland, NZ</p>
+<h1 style="margin: 0; font-size: 56px; line-height: 1.02; font-weight: 200; letter-spacing: -0.035em">Stop losing your evenings <b class="grad" style="display: block; font-weight: 600">to stock, invoices and rosters.</b></h1>
+<p style="margin: 0; font-size: 19px; color: #B4C0CE; max-width: 600px">Axiom Retail sets up AI automations for dairies, superettes, liquor stores and independent shops. A fixed price for each build, aiming to go live within two weeks, with time saved measured before and after.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
+<a href="#book" style="background: {{accent}}; color: #05080E; text-decoration: none; padding: 14px 22px; border-radius: 8px; font-weight: 600; font-size: 16px">Book a free 30-minute AI time audit</a>
+<a href="demos.html" style="background: #EEF4FA; color: #05080E; text-decoration: none; padding: 14px 22px; border-radius: 8px; font-weight: 600; font-size: 16px; border: 1px solid #2A3A4E">See the demos</a>
+</div>
+<p style="margin: 0; font-size: 14px; color: #8A98AB">No lock-in. Your data stays in your own accounts.</p>
+</div>
+<div class="hud stage" style="flex: 1 1 440px; min-width: 0; height: 420px; border: 1px solid #1C2836; border-radius: 16px; background: radial-gradient(ellipse at 50% 45%, #1C130D 0%, #0A1220 45%, #05080E 75%); overflow: hidden; position: relative">
+<canvas ref="{{setCanvas}}" role="img" aria-label="AR.Ai logo formed from glowing ember and cyan particles that scatter around the pointer" style="width: 100%; height: 100%; display: block; cursor: crosshair"></canvas>
+<button type="button" onClick="{{replayIntro}}" style="position: absolute; right: 12px; bottom: 8px; min-height: 44px; padding: 8px 14px; background: rgba(5,8,14,0.6); color: #5FE1FF; border: 1px solid #2A3A4E; border-radius: 8px; font: 700 11px 'JetBrains Mono', monospace; letter-spacing: 0.14em; cursor: pointer">▶ REPLAY INTRO</button>
+<span aria-hidden="true" style="position: absolute; left: 16px; bottom: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.16em; color: #8A98AB">AXIOM RETAIL // MOVE YOUR POINTER</span>
+</div>
+</section>
+
+<section id="services" style="background: #0C131E; border-top: 1px solid #1C2836; border-bottom: 1px solid #1C2836">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-direction: column; gap: 32px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 8px; max-width: 720px"><h2 style="margin: 0; font-size: 36px; line-height: 1.15">What we automate for retailers</h2><p style="margin: 0; font-size: 17px; color: #B4C0CE">The repetitive back-office jobs that eat into your evenings.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div class="hud tile reveal" style="flex: 1 1 240px; border: 1px solid #1C2836; border-radius: 12px; background: #0C131E; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span class="live">AUTOMATED</span><h3 style="margin: 0; font-size: 19px">Stock reorder alerts</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">Low-stock items flagged daily, with a draft order ready for each supplier.</p></div>
+<div class="hud tile reveal" style="flex: 1 1 240px; border: 1px solid #1C2836; border-radius: 12px; background: #0C131E; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span class="live">AUTOMATED</span><h3 style="margin: 0; font-size: 19px">Supplier invoices into Xero</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">Invoices read by AI, checked by you, and entered without retyping.</p></div>
+<div class="hud tile reveal" style="flex: 1 1 240px; border: 1px solid #1C2836; border-radius: 12px; background: #0C131E; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span class="live">AUTOMATED</span><h3 style="margin: 0; font-size: 19px">Rosters and timesheets</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">Shift reminders, swap requests and timesheet summaries for payroll.</p></div>
+<div class="hud tile reveal" style="flex: 1 1 240px; border: 1px solid #1C2836; border-radius: 12px; background: #0C131E; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span class="live">AUTOMATED</span><h3 style="margin: 0; font-size: 19px">Reviews and enquiries</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">Draft replies to Google reviews and common customer questions for you to approve.</p></div>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-size: 36px; line-height: 1.15">How it works</h2>
+<div class="flow" aria-hidden="true"><span class="packet"></span><span class="packet p2"></span><span class="packet p3"></span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div class="hud tile reveal" style="flex: 1 1 280px; background: #0C131E; border: 1px solid #1C2836; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; color: #5FE1FF">// STEP 1</span><h3 style="margin: 0; font-size: 21px">Free AI time audit</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">A 30-minute chat about your week. You get a one-page list of the top three tasks worth automating.</p></div>
+<div class="hud tile reveal" style="flex: 1 1 280px; background: #0C131E; border: 1px solid #1C2836; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; color: #5FE1FF">// STEP 2</span><h3 style="margin: 0; font-size: 21px">Fixed-price build</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">One automation built, tested with you, and aiming to go live within two weeks. The price is agreed upfront.</p></div>
+<div class="hud tile reveal" style="flex: 1 1 280px; background: #0C131E; border: 1px solid #1C2836; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; color: #5FE1FF">// STEP 3</span><h3 style="margin: 0; font-size: 21px">Care plan</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">We monitor it, resolve issues promptly, and report the hours saved each month.</p></div>
+</div>
+</section>
+
+<section style="background: #0C131E; border-top: 1px solid #1C2836; border-bottom: 1px solid #1C2836">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-direction: column; gap: 32px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 8px"><h2 style="margin: 0; font-size: 36px; line-height: 1.15">Simple, fixed pricing</h2><p style="margin: 0; font-size: 17px; color: #B4C0CE">Starting prices in NZD, excluding GST if applicable. Each build gets a fixed quote before work starts, and the review fee is credited if you go ahead.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div class="hud tile reveal" style="flex: 1 1 220px; background: #0C131E; border: 1px solid #1C2836; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 18px">Detailed process review</h3><p style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 28px; font-weight: 700">from $300</p><p style="margin: 0; font-size: 15px; color: #B4C0CE">Process map, savings estimate and a roadmap.</p></div>
+<div class="tile reveal" style="flex: 1 1 220px; border: 2px solid {{accent}}; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 18px">Quick-win build</h3><p style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 28px; font-weight: 700">from $1,200</p><p style="margin: 0; font-size: 15px; color: #B4C0CE">One workflow, aiming to go live within two weeks, with training.</p></div>
+<div class="hud tile reveal" style="flex: 1 1 220px; background: #0C131E; border: 1px solid #1C2836; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 18px">Care plan</h3><p style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 28px; font-weight: 700">from $250/mo</p><p style="margin: 0; font-size: 15px; color: #B4C0CE">Monitoring, fixes and one small improvement a month.</p></div>
+<div class="hud tile reveal" style="flex: 1 1 220px; background: #0C131E; border: 1px solid #1C2836; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 18px">Growth retainer</h3><p style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 28px; font-weight: 700">from $1,000/mo</p><p style="margin: 0; font-size: 15px; color: #B4C0CE">New automations each quarter and a monthly results meeting.</p></div>
+</div>
+<a href="services.html" style="font-weight: 600; font-size: 16px; padding: 12px 0; display: inline-block">See full services and pricing →</a>
+</div>
+</section>
+
+<section id="products" style="max-width: 1200px; margin: 0 auto; padding: 64px 24px 0; display: flex; flex-direction: column; gap: 24px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 8px; max-width: 760px"><h2 style="margin: 0; font-size: 36px; line-height: 1.15">Products</h2><p style="margin: 0; font-size: 17px; color: #B4C0CE">Ready-built systems, set up and tailored for your store.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<a href="products.html#axiom-01" class="hud tile reveal" style="flex: 1 1 250px; min-width: 0; background: #0C131E; border: 1px solid #1C2836; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: #EEF4FA"><div class="shot" style="border: none; border-radius: 0; height: 170px"><img src="assets/axiom01-hud.jpg" alt="AXIOM-01 particle HUD interface" loading="lazy" style="height: 100%; object-fit: cover"></div><div style="padding: 18px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; font-weight: 600; color: #FFB27A">Flagship · from $1,000</span><h3 style="margin: 0; font-size: 18px">AXIOM-01 – Offline AI assistant</h3><p style="margin: 0; font-size: 14px; color: #B4C0CE">A private AI assistant that runs on your own computer, with optional customisation.</p></div></a>
+<a href="products.html#vision-lp" class="hud tile reveal" style="flex: 1 1 250px; min-width: 0; background: #0C131E; border: 1px solid #1C2836; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: #EEF4FA"><div class="shot" style="border: none; border-radius: 0; height: 170px"><img src="assets/vision-store.jpg" alt="3D store floor with live in-store counts" loading="lazy" style="height: 100%; object-fit: cover"></div><div style="padding: 18px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; font-weight: 600; color: #5FE1FF">Cameras · from $800</span><h3 style="margin: 0; font-size: 18px">Vision + Loss Prevention</h3><p style="margin: 0; font-size: 14px; color: #B4C0CE">Visitor counts, busy zones and loss-prevention patterns, without identifying anyone.</p></div></a>
+<a href="products.html#warehouse" class="hud tile reveal" style="flex: 1 1 250px; min-width: 0; background: #0C131E; border: 1px solid #1C2836; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: #EEF4FA"><div class="shot" style="border: none; border-radius: 0; height: 170px"><img src="assets/warehouse-map.jpg" alt="3D map of a distribution centre with trucks at dock doors" loading="lazy" style="height: 100%; object-fit: cover"></div><div style="padding: 18px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; font-weight: 600; color: #5FE1FF">Warehousing · from $800</span><h3 style="margin: 0; font-size: 18px">Warehouse Infrastructure Mapping</h3><p style="margin: 0; font-size: 14px; color: #B4C0CE">A live 3D map of docks, trucks, forklifts and stock at your site.</p></div></a>
+<a href="products.html#tower" class="hud tile reveal" style="flex: 1 1 250px; min-width: 0; background: #0C131E; border: 1px solid #1C2836; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: #EEF4FA"><div class="shot" style="border: none; border-radius: 0; height: 170px"><img src="assets/tower-2050.jpg" alt="2050 concept render of a garden tower on the Auckland waterfront" loading="lazy" style="height: 100%; object-fit: cover"></div><div style="padding: 18px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; font-weight: 600; color: #9B7BFF">3D · from $500</span><h3 style="margin: 0; font-size: 18px">Tower – 3D building designs</h3><p style="margin: 0; font-size: 14px; color: #B4C0CE">Interactive 3D models of your store, office or building for planning and presentations.</p></div></a>
+</div>
+</section>
+
+<section id="demos" style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-direction: column; gap: 32px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 8px; max-width: 760px"><h2 style="margin: 0; font-size: 36px; line-height: 1.15">See it working</h2><p style="margin: 0; font-size: 17px; color: #B4C0CE">Interactive demos built with sample data, so you can see exactly what you would get before you spend anything.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div class="hud tile reveal" style="flex: 1 1 320px; background: #0C131E; border: 1px solid #1C2836; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column"><a href="demos.html#invoice" aria-label="Try the interactive demo: invoice to Xero" style="height: 180px; background: radial-gradient(ellipse at 30% 40%, #121C2A 0%, #05080E 80%); display: flex; flex-direction: column; justify-content: space-between; padding: 18px; text-decoration: none; box-sizing: border-box"><div class="mini" aria-hidden="true" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #5FE1FF; line-height: 1.9"><span>▸ INV-2041.pdf received</span><span>▸ 6 lines read · GST $37.25</span><span>▸ owner approval ✓</span><span>▸ Xero bill created</span></div><span style="font: 700 11px 'JetBrains Mono', monospace; letter-spacing: 0.16em; color: #FF9A5C">▶ TRY THE INTERACTIVE DEMO</span></a><div style="padding: 20px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; font-weight: 600; color: #FFB27A">Demo · sample data</span><h3 style="margin: 0; font-size: 18px">Invoice-to-Xero assistant</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">Shows a supplier email becoming an approved bill, step by step.</p></div></div>
+<div class="hud tile reveal" style="flex: 1 1 320px; background: #0C131E; border: 1px solid #1C2836; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column"><a href="demos.html#stock" aria-label="Try the interactive demo: low-stock alert" style="height: 180px; background: radial-gradient(ellipse at 30% 40%, #121C2A 0%, #05080E 80%); display: flex; flex-direction: column; justify-content: space-between; padding: 18px; text-decoration: none; box-sizing: border-box"><div class="mini" aria-hidden="true" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #5FE1FF; line-height: 1.9"><span>▸ 07:00 stock check</span><span>▸ 3 items below minimum</span><span>▸ draft orders by supplier</span><span>▸ approved · emailed ✓</span></div><span style="font: 700 11px 'JetBrains Mono', monospace; letter-spacing: 0.16em; color: #FF9A5C">▶ TRY THE INTERACTIVE DEMO</span></a><div style="padding: 20px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; font-weight: 600; color: #FFB27A">Demo · sample data</span><h3 style="margin: 0; font-size: 18px">Low-stock reorder alert</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">A morning message listing what to reorder, grouped by supplier.</p></div></div>
+<div class="hud tile reveal" style="flex: 1 1 320px; background: #0C131E; border: 1px solid #1C2836; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column"><a href="demos.html#review" aria-label="Try the interactive demo: review replies" style="height: 180px; background: radial-gradient(ellipse at 30% 40%, #121C2A 0%, #05080E 80%); display: flex; flex-direction: column; justify-content: space-between; padding: 18px; text-decoration: none; box-sizing: border-box"><div class="mini" aria-hidden="true" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #5FE1FF; line-height: 1.9"><span>▸ new review ★★★★☆</span><span>▸ reply drafted in your voice</span><span>▸ owner approval ✓</span><span>▸ posted to Google</span></div><span style="font: 700 11px 'JetBrains Mono', monospace; letter-spacing: 0.16em; color: #FF9A5C">▶ TRY THE INTERACTIVE DEMO</span></a><div style="padding: 20px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 12px; font-weight: 600; color: #FFB27A">Demo · sample data</span><h3 style="margin: 0; font-size: 18px">Review reply drafter</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">Friendly, on-brand replies to Google reviews, ready for you to approve.</p></div></div>
+</div>
+<p style="margin: 0; font-size: 15px; color: #B4C0CE">Also developed by our founder: <a href="https://pavi44m.github.io/Agent-Shelly-0.3/" target="_blank" rel="noopener noreferrer">Shelly ↗</a>, a personal analytics agent, and a <a href="https://pavi44m.github.io/Agent-Shelly-0.3/supply-chain/" target="_blank" rel="noopener noreferrer">supply-chain dashboard ↗</a> using synthetic medical-import data. Both are personal projects, not client work. <a href="demos.html#projects">See all projects</a> or the <a href="https://pavi44m.github.io/pavibamunu/" target="_blank" rel="noopener noreferrer">founder's portfolio ↗</a>.</p>
+</section>
+
+<section id="pilot" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 64px">
+<div style="background: #16100B; color: #EEF4FA; border: 1px solid #3A2414; border-radius: 16px; padding: 40px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #FFB27A">Founding-client pilot · three places</p><h2 style="margin: 0; font-size: 32px; line-height: 1.2">Become one of our first three retail clients.</h2><p style="margin: 0; font-size: 17px; color: #C9CED8">A pilot price of $650 on your first build (standard listed price from $1,200), a complimentary process review and two months of care at $125/month, in return for allowing us to measure the results and publish them as a case study.</p></div>
+<a href="pilot.html" style="background: #EEF4FA; color: #05080E; text-decoration: none; padding: 14px 22px; border-radius: 8px; font-weight: 600; font-size: 16px">Apply for the pilot</a>
+</div>
+</section>
+
+<section id="trust" style="background: #0C131E; border-top: 1px solid #1C2836; border-bottom: 1px solid #1C2836">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-direction: column; gap: 32px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 8px; max-width: 760px"><h2 style="margin: 0; font-size: 36px; line-height: 1.15">Your business data, handled with care</h2><p style="margin: 0; font-size: 17px; color: #B4C0CE">How we work with every client. Each commitment is written into your service agreement. <a href="trust.html">Read the full details</a>.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 18px">NZ Privacy Act 2020</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">We follow its privacy principles and collect only what an automation needs. Some AI providers process data overseas, and we name them before anything goes live.</p></div>
+<div style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 18px">Least-privilege access</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">Separate service accounts, never your passwords. Access is removed when work ends.</p></div>
+<div style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 18px">A human stays in charge</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">Anything sent to customers or involving money waits for your approval.</p></div>
+<div style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 18px">You own it</h3><p style="margin: 0; font-size: 15px; color: #B4C0CE">Once paid for, workflows run in your accounts and are documented, so you are never locked in.</p></div>
+</div>
+</div>
+</section>
+
+<section id="about" style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div class="hud" style="flex: 0 0 220px; height: 275px; border-radius: 16px; border: 1px solid #1C2836; box-shadow: 0 0 0 1px rgba(255,154,92,.25), 0 18px 50px -20px rgba(95,225,255,.45)"><img src="assets/pavi-bamunu-2026.jpg" alt="Pavi Bamunu, founder of Axiom Retail" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display: block; border-radius: 16px"></div>
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 36px; line-height: 1.15">About Axiom Retail</h2>
+<p style="margin: 0; font-size: 17px; color: #B4C0CE">Axiom Retail was founded by Pavi Bamunu (PB), a Unitec First Class Honours graduate (Master of Applied Business, Business Analytics) with more than 10 years of retail experience across multiple countries, most recently as a supermarket duty manager in Auckland. We understand where retail time really goes, and we build automations that give it back, measured in hours saved.</p>
+<ul style="margin: 0; padding-left: 20px; font-size: 15px; color: #B4C0CE; display: flex; flex-direction: column; gap: 6px">
+<li>Master of Applied Business (Business Analytics), First Class Honours, Unitec</li>
+<li>MBA (International Business), Buckinghamshire New University</li>
+<li>4+ years at Samsung Electronics in product management and B2B enterprise sales</li>
+</ul>
+</div>
+</section>
+
+<section id="book" style="background: #1C130D">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-direction: column; gap: 16px; align-items: flex-start">
+<h2 style="margin: 0; font-size: 36px; line-height: 1.15">Find out where your time goes</h2>
+<p style="margin: 0; font-size: 17px; color: #B4C0CE; max-width: 640px">Book a free 30-minute AI time audit. No obligation, and you keep the findings either way.</p>
+<a href="contact.html#message" style="background: {{accent}}; color: #05080E; text-decoration: none; padding: 14px 22px; border-radius: 8px; font-weight: 600; font-size: 16px">Book my free audit</a>
+<p style="margin: 0; font-size: 15px; color: #B4C0CE">Or email <a href="mailto:hello@axiomretail.co.nz">hello@axiomretail.co.nz</a> · Call <a href="tel:+64225444799" style="white-space: nowrap">+64 22 544 4799</a></p>
+</div>
+</section>
+
+<footer style="background: #06070A; color: #8A98AB; border-top: 1px solid #1C2836">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px">
+<span>© 2026 Axiom Retail · Auckland, New Zealand</span>
+<span><a href="contact.html" style="color: #8A98AB; padding: 12px 4px; display: inline-block">Contact</a> · <a href="privacy.html" style="color: #8A98AB; padding: 12px 4px; display: inline-block">Privacy policy</a> · <a href="terms.html" style="color: #8A98AB; padding: 12px 4px; display: inline-block">Terms</a></span>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#FF9A5C","options":["#FF9A5C","#FFC46B","#5FE1FF","#9B7BFF"]},"countdown":{"editor":"enum","options":["Auto","Always","Off"],"default":"Auto"},"$preview":{"width":1440,"height":4200}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    let seen = false, reduce = false;
+    try { seen = sessionStorage.getItem('arai-intro') === '1'; } catch (e) {}
+    try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+    this.reduce = reduce;
+    this.LAUNCH = Date.UTC(2026, 11, 3, 11, 4, 0); // 12:04 am NZDT, Fri 4 Dec 2026
+    const mode = props.countdown ?? 'Auto';
+    const pre = mode === 'Always' || (mode === 'Auto' && Date.now() < this.LAUNCH);
+    this.state = { intro: !seen && !reduce && !pre, cd: pre ? 'count' : null, now: Date.now(), pulse: 0 };
+    this.setCdCanvas = (el) => { if (el === this.cdCanvas) return; if (this.cdEngine) { this.cdEngine.stop(); this.cdEngine = null; } this.cdCanvas = el; if (el && !this.reduce) this.cdEngine = this.countField(el); };
+    this.cdPulse = (e) => { if (this.cdEngine && e) this.cdEngine.pulse(e.clientX, e.clientY); };
+    this.cdPlayReveal = () => this.startReveal();
+    this.fields = {};
+    this.axiomPts = 'WR8BrGkBoYQAeAwBXSMA1O4AYhQBhB8AbfMAXYsAgE4AaGwAcJoAVjsAVyEBf8IAgZ0AqWwBU8wBS3UBpPkAjy0Ac3cArmYAmksAS4EAdzMAXcgAZt4AXh8AYWMAnTsAdRYAWeYAWlsAVyMBhZ4AliwBbOgATjABag0BWywAaEkAUWMANekAjKUAcEgAcwkBkiQASv0ASmEAnqMBlRABfwwBcdYAd4AATEIBm0MAWxgBlScAhwsBX9QBRGMAfx4BXLMBVywAihIAiIMAS+YAhwsBbsgApCoBhxgAiQoBbD4Bn64AVGgAddkAUDABn0IATDgBdvkAFvEBUEgBrFwAb0MAWrUBlA4BmhMBT1UBhTUAR9cBm7MBXnQAc5oAfqQAhMAAW+4AoCMBk4wAcyIARF4AacIBmOUAe7kAZQ0Bc0wAUyYBtv0AgSIBZDUAekwAbBIBWt8AXZEAjyUAbmkAgxUAU4cBTjMBdQ4BixwAYHcAopAAT0UBZpMAXksAUx8BoUMATFQBzuoAnRwBkBcArXgACvYA2OkAeKYAhxMBX8kAWKEBfyIAZGIAig8AU8gAjKsAVMkBbLkAmTkAkcMAYTYBViEBoFIAW2kAbD0Ak4UAdIQAbzQApIsAe0wAnLEBZT4AisYBbFgAWHYAhJ4AmG4AkzgA+/kAVhkBU0UATHUBoCQBVsYBeMEAoZEAt+cAXLgBpD8AfZQAnEgAYrYAbFEAYyQBOeAAcqMAmbQBqHgAn8ABrl4BbnoAmxIAV3cAm8sAnqcBosgBcWkANuIAnhsBh+AAf08AmBcAXYoAsGAAeFsAvdgAVCEBbYkAllcApnAARmoBdiAAimwANtwAXScAfggBWRMBTGEB8vgAhQ8AAvsBRXIAiR0ARlkApi0Bf6oARnQAYz0AoDcARN4Ac7sASlwAnFYAnLIBQ/gAWRUBdyQBi00Aj2sAghQAchABpjABqFEBXbMBb4cAgwwBlw8Ak18AO+AAIOsAqU0BJeQALO4AZVYAlrUATE0BbSQAqnwBmRYBn5oBUcoAP+sARV8Bfh0AMOgAWd8A9fYAi4EAip4AcE8AVCkBoj4AXKwBVkUAXKMAVmoAbV8A9vcAXCYBdWcAjSUAUPAAUWcAYEcAVCYBnIIAjlQAfh8AkQwBXFMAeH4ARW4AuOcANeoA1fAAascAVWUAdW8ArVQAS1UBfg4Bi8YBTjUBhgwBSmMAXasArlwAdU0Aa5kApSUAfAgBgYEARnEAZt0AlVgAXsIAiAkBjgsBnYMAjzEAlxMBlB8AT08BdUcAXHkANeQAVk4AdikBdH0AdQUBbVEAkUMAeFIAbhABm3YAU4wBWLYBXvUAcksBn5gBeF4AVjABR+QAgrUA8fEAZ80AUewAnx4BhgkBZiwARlcAk6IASl0AYm0AlroBZhMBop8BeQ8BUjYBaa0AoaEBilYAUT8BddAApTsBeAwBdTYBcgoBicoBfB0Au/gAZC8BpUEAoX8AlEEATVABZxoBX1IAYwsBmDEAJeoBZDwAZzoBeqAANOIAgT8Akk8AoKoBgsQAUYgBbSgAVikBi7gAjKgAfuYAk78BW1kAWCABK+UAfqQAenwAXaAAfFEAXkkASnwAemYAWakBrvAAeNcAfFIAUk8BHe4AkFMAjMYBghgAY18AjW0AiMkBwOEAUyQBg4kAVI4BfyMATNMBY3cAQvUAaioBTm8BcEQBe5MAWIYAqmwBUEUBSWoBTE8BROUAqGEBTWUBVzgAWjcB7/QAZEIAPN4BV4IAZvkAcCYBUPEAlL0Bl3oAV6gBc60AUF8AlJAAizIAdQoBkp8AmWQA2egAcjkAjMwA/voAjuYAcPYAdyUBkiYAgTIBaEwAkxwAYyMBaAoBPPAAWEwAhYwAomAAkbQAVckBhVEAfnIAgBkAYD0AZDEBp0EBp0UBn3wAgkYATEYBVdIAjQgAhAYBkxEBTt0AUpABga8Ae/QAaDABsuwAgjUAR24AiKAAccYAoDYArWQAaA8BYD0ArPoAkukAqX4BcMIA5OcAW0YAY/kAV18AcyUAnnAAb4IAoaMBVJ0Bew4BgpIAbu0AcJ0AJ/gAbGwAe8oAViEBOuYAUF0AReAAZEQAWowAR9cBjakAl4oANPcAfRcAchoAY3YALvQAVaIBaUIAixsATl8BbmUAqmIBVTsAeuEAcT0AcxsApUoAa/AAgiUAUTwB6+0AcUoAY9YAZQ8Bs+QAaTMBUikBXbQBOfsAKvUAnbcBpusAMPsAR3YAnSIAR9gAZFMAi0IAhWkAkQwBbAoBfjkASYMAnrYARfUApMwBHPEAXJEAZLEAU4AAkBUAihIBYLkAnS0AnMMAsGIAjgcArngAr10BhBQBWzgAU0EAZUkAgyYAS14BbIYAkPIAgRwAmRUBeisAbTAAoiUBeBUBoi4AfDEATGYBpZUBak0AUicBchkBTzkBUycBnWUAvd8AXqsAXC0Abg0BWxMBp1wAX00AeqAAlBYAdDcAfqEAnnoArG0BmOgAoBwBUiwBYHkAUHkAM/kAF/kAT4ABZrkAkKUAoh8AY4QAkkEAYEwAcSQAhgcBQ9kAgKsAmrcBZT0AdFgAWygAW4QAZNQAX8AAcO8ApzgBYKYAax4AT3IBjBsBYnMAYHMAqkkBUEoBe6kAnmUAoVYAihwApjwBYNcA5/cAbU8Bh98AWuAAbDAAdTsBn6QBoEEAb/QAqE0Baq8AVqgAey8Add0AnEYAhBsAYBABh18AbY8AdzoAbtUApjkBo9cAoDgAhCUAqV4BjUoAmlMAfNgAZn0AdIUAiFIAZcoASmoBi7UAlesAp4cBe1wBYTkAYeoAeLsAXscAkDAAW10Bc+IATjYBfMsBaXIAhzAAaU8AghUAc54Am64BfgwBS0AAYrwAUS0Bc3IAncgAqnoBex0B3ukBX7UBrXkAhUYASn4AZ1MAWR0Bdx0AYg8BnyYAnDUAaJAAk30AXIEApc0BgxgBVlIAmRUBTlkBhhUAeBMAaRoAgFIAY7sBkTwAiTMAqz0AZWQAXRUBZ18Ann4AWs8AdhEAcccBk3sAiH0AdRAAReEApzsBh3QAaHMAWOoAloQAGfwAWjMBUJoApHwAamwApo0BqHYBaEcBoJMAgBYAqWUBS2ABbC8AoXoAY50Ahx4AVD8AjhIApoMAmBYBUTIBrl4Bgl8AaA0BEPMBZTIAdIcAUzEBqYIBfUsAZkQBlGQAdn8AeIMAaKMAazoAXBgBTjcBqEUBoYYATVgBUUIBnhkBc4MAgRsBSm0AXqMAW4sAjSUASUwAFPEBkRcAYJ8AT1wBqIcBZVMAXB4BcHgAeQcBUN0AicYAh08Aj3IAbHAACPkAeA4BbEABeVYAWsIBXrAAW1oAgwgBVJUBbFYAaR0AmY4Aj14ATkEBgDoARW4AijYAUlMBhPEAXWUAUDcBVG4AROwApN0AYZ8AOOcAmLgBWKABa1sAkCMAmrABd5AACPcBakQASeAAfTAAgPIADv0AkQ8BTEUBJv0AKPcAnp0BgyAAggYBYzYAxPIAXMkAflsAnboBJegAZ0AAv98AkzoAmkYAkQ4BoyUBRnYBeQsBXnQAiyYAerUAnh4Bly0BdToAW34Ae8oAercAebMAV6EBRnQAqkgAjygAPtwAf1YAppYAaRMAT00BkRkAaEsAmbEAYEgBbKEAoB0BdFEAS1cBYGsAhTIAeaUAteIAjMoAcQwBr2cAfkkAfHsAfBYAna8BVVgAZvIAdAoBg1gAXmcAT9EBhrgAgSkBfUEAiLEAelkATzkB7O8BZ9YAj0sAXXUAN+4Ajy8A3ekAM+MAdK4AlaIAWaEBbHQASX4AmSwAgHkAaJ4AomcAe6AAamEAWsgAaqwAVxcBfrwAqDwAWh0BjUQArG8Bc0YAYi0BeLwAh08AbOAAazUAWaMBg0sAWNgAopQAV6ABhhgAZLcAY0sAmbMBR9cBgR0BfgkBi7kASPcA2ecAkVwATtIBcQsBcREBdn4Ab3AAds4AjzMAYmIAP/sAdUAAYlUAqIYB4vwApCkBmKMArFcAeVUAbzcAfWIAinwAhlIAo2sAUJAAptgAjHgAb1EAJPYAjicAZg8BYukAWjkAfiMAg1EAUEkBb0sAVtkAZT4Amx8AbS8AE/MAklsATE0BY78AW/AAqWsBlcsAiTkAeEoAfnwATjQBUjsBoSoAjTkAbtQAh8UAXhwBokoAZ60AWtsAUXgAe64AbTQBXcAApc0BeFYAkjMAcY4AUY8BiwQAhW4A5vAAfAwBniAAYBEBVF0Aa1EARt8AexMAVCwBmvAAcwoBbjgAflMAbQQAqT0AoIQAVIkAj4YAdpYAhYgAig0Bh5gAqn4AXzAAdFkAeDQAwt4AdTwBUCUBVsYBmbkAQ9kBZp8AV1gAWmUAXXcAToMBE/IBTzkBn7wAdAkBpSoBuvIAUTcBWGwA2+sAcZgATGcBeKYAffkAJPEAZykBTiEAYz0BViIBnrsBUdMBYSIAahQAf0UAaaIAY70Bc2EAg5IAW+wAX+EAix0AoqkAib8A2ekAmlgAaCQBcWQAVU8Ah8cAY5cAV6ABppcAhCEAbhEBqlMBWNgAnZUAVsQBm4sAn8EBKv0AV6oBltwAKfgAWrMBU8sBfxUAew0BWu0AejQAfEEAoSABoJAAjQwBoMYAiz8AY7UAwuoAbqMAmFoAlIwATtoAhqkAeTcBdwcBO+EAdYsAbhIBS3YBW4AAfT4AMuMAbTQBeyIAXEIAT0gByeMAZJkAcB4AY1MAjBoBVagAQNoAnRgBU2kAbjUAUD0BYLUB+/gAeTwAe3MAhkIAkRIBcYUAViQBlqIAerUAoSEBWYMAaS4AZLoBcD0AoqIBU5UBWjAAcdIAdUsAc70AR2QBR18AZ6kAVkgAd7sAkF4AWbMBnaUBFvIAY1YApkoBz/wAmG0Aq1gAnaYBiTYAhfUAV7gAUZYApz4BVcoBO+wAV8QBj+oAbRgAeLQArN0AfGUAZBYBfHQAfjUAYA0BdfAATdIBkpAAbbYAZp4AamEAWx4Bgj4ARmsBTUEBfx8BoEgAVSoB6u8AfTAAdFMAU3MAejcAsWgARXYAgxAAE/MBS3IBciIBK/oAUycBX68AaWYAjzcAVVAAqWYBb04AbTUApFgAqFwBnqIBoywBZQ8BixMAU48BRnUAGPkAmyoAPOQAmx8AZycAopcBUyYBhH8AlJ4Amh4AWcQBT1oBuvcAfggBgBUApooBfzcAcVUAwekAdEkAehAAXiIAc3cAcL4AfbkAa2QAaTQBWB8BeDEA3+kAqFYBZh0BopEARGEAgAwBD/kAi/IAnDgAbtIASmABn54Bd5cAjbAAql0BhCIAi8gBqF0BeV0AfbkAa6IAEPsAk1IAUZABjhYAgxwAejcATDwBWl8AmDIAufAAaFoAZlEA1ugAa8UAYb0AgusAYbIAiEEAFPYAiwsBLOcAbFkAkEcApWQAUVUAvNsAVckBXbUBbTMBg10AXhUBarQAjg4BZ1MAcSMAOtkA5OwApz0Be98AUCgBfKkApDYBsF4AU4cBpEoAUCwBdoAAVMUAEP0ArUQAkzcAiBQAmi0AcQsBdTYAW64BdhwAoJUBXD8AmzIArWYBTFwBdF4Ahx0AmXkA2OgAdwgBgBUAXH8AZUQBbDcAyPsAk0EAIu0AZIkAZQwBXjkAcBUAS3IAYOoAYBABagwBhgwBWjsAYSYBJvcAgb4AN/EAe30AUc0BV6gBTz4BpZcAmj0ASWIAac4AczEAiycAhNgAfmEAYSgATkMBXzwBdOYARWQA1OwApGMAR/EA3+sAc3oAasIBpz0BlxwAi4UAYBEBdmMAoooAa7wAzeYAfC0ARt0AemkAUIsBSmIAwNcAakABgQcBbdAAgpoAYasAaB4BcC0BVIwBd7UAX5oAiJgAWiMBT18BV0YBWLIAX20AjawAWaQBqOkAvdoAhRAAoJwBeE8AnxkBe2UAbtYAncUAnhoBnS0AXqQAG/cAWRUBmhcBg6QAkokAVMoBWiwBhmgAYMcAZ1EATFUBZQ0BosUAa14AcFAAVZgBeNkApt0ApkgBZoYAUNQAjMQBjpoAWM4AiGsAdnsAnyUAc6gAaz0ATnkBcwUBTFQBg4gAcI4AWXkAcDcAYZgAY5oAqYABT1ABlSMATXcBjhABtusAdUsAWz0AT18BXBoBzeIBBPkBUM4BTXwB9PEAf0YAa2IAaCcBp1oBYO4AoJoBWXQArHIAVZABbocArV8BT2wAXRoBT14Bfp4AfDEAkTsAWckAXiABUiwBVswAVR4BfEAAfuoAZ1cAfMwBZLsBhgoBTzABUOoAdkQBTFYBFPAAdhsAw/gAU5UBiI4AcgQAcY4Ars0AdFMAaRQBgCABYRUBZVgAZMwAdhEAqlYBf1QAZFQAS3ABenEAey0AbMUBTW0BX0oAT/YAWKgBUyUBk/cAgn0Ap0gBbjQBXxMBVzUBjT0AgkkAyvsAg4EAjCsAYk4AYlsAdxYArGMBRmwBKuoAi1wAb6IAm6AAjicAWXoAbl8AoCUBEf0AhRcAaeMAek0BmRYBkvYAiJkAZ1YAZ9QAZqgAgVgAXbIBficBW6sB3+sAV8cBo/sAlMUAfmMAYXkAl7wApY8BcBQAXBIBUDsBTswAnDAAd0QAps4BZB8ApzwBYDgBlQ8Bc7QAXEQAn1YAj0YAaRMAqdYAgyAAYT0AZqwAfkoAXmsAckYAUHgAl0MAhmAAbwgBewkBYmsAYMwAgv0AosgBpG8AU5QBZJ0Ana8BRvwAbEkAYF4AZ8ABeTABnhkBL+cAiwkBQuUA4+sAUiYBmrgAhT0AbToB3PoAseMAXbsAsFwA2/oAU3sAKfkAiawAiA8BX8YAadQALuIAbIsAWg4Ac90Af1kAeCwBbi4AeS0AeswBXxQBz+wAcwkBma0AejIASG0AiSgAb+cAZCQBVGMAfoYAWGAAgDAAVT4A6fAAjx4AgQoBpekAPuMAX6IAgWQAD/QAdFcAdwgBflwAYnAAgnUAceMAXRMBYdoAk24AnrABlVcAlD8Ap0cBljsAamAAX4MATNEAdygAqV8BqHEBpMwBoKkBY4wAZZ4ATF8BZ8kATNQBkHoAcB0Ae1oAjzkAfSsATUABg8wAY0oATlsBelEAhikAk3sAU1gA7vAAgooAVvkAsdsATWgBagkBYy8BbB0AnrIAUyEBoJQAUEUBe2UAmbgBiD8AbycAZT4AR/IAS3YApz0BZiIAaBMAVkcAXIgAoGAAgMoBwfwATHsBTEkBfcUAmRcBlrkBUeIAaL8BWRkBW34AkFcATdYAWiYBTnABR3gBj8IBqlcBTzgBYaoAZhwBUU4AmmMAa8IBqFoBY3kAop8BV58BDvYAfWIARXsAewoBfysAVTYBei8ATm4BgiwArnsAas8AXhQBjzUAl2kAdg8AZSIAm3wASVUA1OgAUnsBXbkAbUkAvdkAVokAyusAgDYAchwAYJ8Aih4AdxUBolIAVqIBo0wAdLcATmABTT0BS3IBp4UBUCMASoEAWCYBGvcAenEAVS0Blg4Bpi8BXEQArXwApJsBnakBUV4AUY4BZ3YApj8BkDAAp1QAo6MAqJAAaAoBZioAXp0Aa8oAW7wBXaEAYjcBt/sAbYQAX+oA5vAATDQA8fcAhxYAVJEBajcAXxgBf3sAVS8Ba8IBqWEBoDoAhQgBb6QAaZAAcMkBj1EA6esAcwsBIOwAbbsAfxoBNvsAaRcAW7cBZzUAmqMAp9MAlh0AqUUB2+UAT2UAXiQAWhcBnB4Aa0wAib4ATWABRmYATF8BdZMAbKAAm7UBqXIBkgwBlbwBWMEBkq8AglwAn+MAXBkBlrMAXYMAdKYAlhMBGfcAZAwBdygBqm0BgHsApSgAUD0BJOsAdkQAqF4BYBwBXXoAoaYBYLMAazMAjE4AY5gANfgAnrwBoDAAYhMBfEYAanAAlToAn8MBZDcAXx4BcIQApS0BT0cBiDgAegwBjqAAbxABpIcAdo0AqHAAlA4BkQ0BTm0BSmgBgQkBcAgBcb4AqEQBeKsAVDkArecApywAUFYAgWkAWKoBYkQAWZYAUzEBn6ABcgoBfCoAbxIBchoAX7UBsGIAXsEAFPgAYyoAZrwA4PcAXkIAWRUBrmEAfnMAVaIBZnsAU0AAkSUAlEgATmMBVCoBnj8AyOIAYVoAlB4AaJsBe0sAUW0Ap1MBeRwAfrIAVHsAegYBTX0AZloAaVwAe60AdzUAVlUAWSABSXoAel0AXg8BcDIATlQBlnEAhxgAXooAgMwBhUYAhxMAhiIAYLoAq3EBZyEAoSYBktIAiqAAg6QAWCEB3vsAXjcAUksApzMB6/EAV48AWnYArVcAhasASGMBq2EBiSMAXM4AcxMB6ukA1+sAXG8AWiUBZDABmiEAn6YAp00BIvoAZUgAYUYBoJ8AReEARnAAeh0AUScBYaoAXLsBjfsAoHsAaMABhJ4AaHYAc8kBcC0BYCQBa0IBdFEADPMAh88AgbQAqOQAnVEALvoAJekBoykBZVAAhUEAUysBNvEAqlIBcd4Aa4MAlREBpVsApr8AdEQAYz4BnhgBfWQA0fEAbQoBfeMAfYMAVTwAyOcAXO4AT/gAY2EATlgBkZsA0eQAY0oAZFcAbgoBTdUBTmEBUmIAXI8AiskAmacArEcAVj8Ak0YAqnEBksoAfgcBaIUAR9YBq3gBmVAAfmQAq20BbY0AXxQBk8QAZnYAmzsATesAeVQAdL4AZz8AenUAlyoAbzsBTkYBcyIAcbkATl8BTEoBkX8AXzIAlFwAfXoAk4kAm1kAj7QAPt4BCfYBUngA6fYA3PAAT5gAhSAAZ5MAaXEAoqYAZDoA9fsAhUkAZP0AeTsAWGUAoqABhjgAYlYAj5oAYLcBGuwAcnYA3/UAlDwAqYYAbrkAeBYBk8IAfcwBgnkAdO0AVqYBjU4Ac8kBSm4ApaEA3vsAV6UBY78AhMsBUiwBmw0AcxUAWWIAC/YAVF8AhO0Adj8AliEAX1YAV9YA5PcAXHMAaVAAXcIATloBXEAAebgAchYAk74B+PQAkBoAY8AAhB4AYj4B+v0AaBABgmAAil4AeygATPkATzQBcOgApHQAnKoBWbQBe54Ao8kBMuIBgSEBWRcBa2AAhxsAeYEAVfEATG0BTyYAaB0AmXEAm7QBWskAaLgAWGIAWeAAhXMAoqEBfAUBSWgBWBcBpkABjRQAY6oAllMAZjABp/QAVZoBrEcAlh0Aj2cAY70Aj2wAkRwAkDEAW8MAhyUAqfkAja8AilUAbyoAgmIARvQAXx0BUDUBlxUBdK0AofMAUXcAaz8AJ/YASYAAkPUAaU8AYiIBnxMAjjkAj1wAT2MAhToAJOgAqHwBiYQAW80ApJ0AWjUAX/QAbSUAUCUAo5UBVX4ATDIAnaYBbRoBS2UB7/IAWOYAaYUAbcQBj5oAhjMAaNsAWIcAqIIBmPMAe3gAdUUAkVkAe3cAWd8AstUAT1QATWcBWBAAepIAcscBpisBmZAAUyEBWtQAfbAA5+8AgDwAnCcAY3sAZBIBps0Biy0AWCABYSMBfacAjRABblkAcikAacABhRABbywAZr0Bc20AiBwAqvsAdk8AcVkAkLMAnWgATdEAqHEBozUBTNQBmZAAbX0Ao6MAjkwApTEBgJsAwNcAZmMAfyABcsgBnHAAdKEAXRoBY8IAneQAjDYAeAYBhEQAdq0AfawAPtgAYy8Ag4EAYhQBUTEBaw8Bpo0BLuYAeYQA1egAXkYAUncAXcoAfSsAb6cAnBUBqE4BmCkAZlwAiS0AeBIBe14An1IAa7EAjAgBkpAAiA4BqmYBiwoB2+oAlGcASWUBchQAhMIAbTkBomMAXK0BV8QBSVIAaBIB4foAkDcAjA4BlYoASuAAdxcAbA8BWJ8BanwAZzgBnzkAYbwAbQoBlTQAmE0AWr4Aa0MAjREAnbQBV6IBhB4Ahq8AaYsAUk4AgH0AcGoAisQA6/MAWEgBfRcBik0AaIQAYDgBmSQAoy8BbNcAc6oAnh4BWEAAZzoBgBwBWtQAkz4Aq3kAXBQBew0BVaQBVo0AnGgAiigATEgBZWsAcy8AhHwAptQAoCgAI+8AkmsAKfkA+/YAeBIBWKABpTUBdYsAZuQAaWEAVZcBopwBpSoAZFoAgz4AgGYAm7oAUyIBUnYATWsBXtUAckoBcccBaBQBaF0AXxsBS9cAhZsAUi8BT08Bfx8AYeMAZuUASuUAgYUAhDkAbWAAoZsAVloAZBEBUG8BbRcAbjMBYcwAUYgBaMUAdqAAoJgBdTYAg6gAXB8BjgkBZkgAfSQAYaQAZj0Biw0BVr4AG/AAc6kAZfQAV8EBUu4AbJ4AYsEAV8UBqEMBXokAfkQAxt8AixAAnh4BakUATkkBWNIAdwkBo88ACPgAkQ8BDfQBjZoAfR8AVtEAZx0BUFEBpzQBW1EAZSIApVAAVnsASGIBaG4AwuUAi9gAjxwAWrIBi8UB4ukAqlMBQe0AU3cASWMARGwATVcBYaMAinEAO+EAW2MAmBAAfSQAX1cAbmMAassAXoEAdiYAZ0AATHIBfMQAV6gBl5IApTcBkTUAXRMBXbkApJYB5/sAebUAiTcAagwBa1sAbG0AS08BZhABbhMAUUwAYYAApSgAfygAVDMAmrMBWbsBemcAkREB2PEAXN4AbAcBfmgAUiYBZVEBV1QAWUIAKesAcFIBchwAlXwAgeQAozIAhWsAa1AAfkIAkDcA7vUAUs4BbqcAmZgAb+8AkxEBq10BU4sBYB8AA/0BoqIBdrkAKvcAe30A5uoAY08Bau0AdmsAlL4BgjoAhGQArHcAZ20AW+0AqWABv+AAVxwBYS4AUigBTCkATX8AbBoAjJ4APd8BEu0AZhEBVjUBTF4BbQkBo54BqmABqFoBWyQBgBMAxOIAiIMAWuEAWFQAbhQAMuIBpz0BUcwB8/MBcDIADvYAp0cBiKgAY3IAT0oBkoQAfAMASWoBsGkAYJAAl7sBVOEAVMgBQd8AZ08AnhoBVpYBXg8BIPQAW2YAZTgAdQwBXtYAVNMAcCAAeL0AZBcBkqQAXnEAXpMAlCAAV8QBkcIBUtUAc1UAZzgAZnUAcaUAbrkAaV8AnoYAj5QArIAAWqwBYUIAaTMAhD0AasQBSPcAUEQBXJgAaX4AfOEAdwkBYIsAON4A1fYAR1gASWYBrdQA8PAAnTMAVuQAgx0AfxAAZA0BYBUBVxkBYTMAzfcAX8cAVhoBUCsBY6QAUIQBTl4BXVoAgbUAZmgBdawAjxkAVioBfoEAjX4AX94AleMAY8kAqEYBfREAZeMA7O4BhQsBgQYBoigBTUwBWagBemAAXJoAecsBaCgBckEATPcAjHMAS2gBT3YBUHUAW64BWN8AUowBUY8BiH0AVDQBVLsAWCwAjDcAekgATG8BWEwAiIQAYV4AW/YAqJUAhAkBXN0AlWkAEfYAdR4AVfUAU5gBp4sBTGkByfcAdNMAem8AXlAATFIBZGUAiSgAlDMAgJoAnr0BYOkAXSQAUkIBkikAkowAVkAAS0QBmRMBaL4AxO8AciEAqGcBbsIAet4ASksAlREBcbwAeagAaVQAZPoATXsBrYAAXxYBVfUAffsAhSUAXbwAWn0AfFMAYoEAWR0Bc0oBpkcBnqABg3AAeQsBrVEATk0BjcIAVdAA9PMA8/EAUmcAVHgAqIUBcmsAaA4BmBsAjcUBabcAnEIApSwBTnsBSNcAXhEBZJcAZTEAVDcAV10AZSUBWLUBTWgBXpwAVdEAXXYAhR8AfcoAEvEAYgwBI+sBSYsAToMBqlIBoiUBUIQBbOMAfwsBUXcAXpEAQewAeAkBqU4Bch4Ap0IB2ukAnykAZ0wAhM0AWbYBI+wBXh4BjhQBpjABpGgAoKABgB0AUo0BUTEBx/UAg3cAXtIAcmgAW70AaHMAVOMAejwA6fcAigkBTlABmCQAXPsAfQoBcj4AqVIBZRUByOwAhL0AT3IBVVYAeysAiSYAVFYAo4gAojUAYNwAfyUAgwwBiAsBTvYAlzUAbhMBn5kBYDsBVvIAVpsBm+MAc5YAWrABimEAploAl8AAnSkAaRMA5OoAm1EAc3gAnFMAe7QAlb4AXioAkr0BpkMBd3sAmWYAptcAglgAUs8BF/EAonwAfcsByuMAizIAbl8AZugAgbkATtcAZoQATlABjsIAVkkAqH4BaC4BelUAXV8AXBwBZhoAxeMA3PoAeyUBZ04AWJ4BYCIAmzwA2fQAp24ASYAAVXMAZToAqIwAgV0AddcAoj0ApCsBRdwAqnIBpjIBdL8Ajj0AW6wBb5gAUT4BW5MAY2cAiwwBYPkAUjkBUFEBheIAZqMAiicAkpIAewoBSYUAW5oAfHoAU0sBY5gATWEBgLYAlA0BTTkBbCQAa2wBiosAVTABbvIAiggBa64AaxsAbwkBlj0AV2MAoDQAh0YAbSAAa0wAgcUATUIBiH4AVS8BeR4AUUMBbQ0BZmQAh6cAb1kAdDEAqUUBl8wATzUBTkcBaqIAYzYAcu8AoCcAhwsBpFoAX3MAqkUAlsEAkdcAWmgAYs4AmMkAYCkBUiIBeiAAcxcBfb8AfVEAdyIAhnYAWkABdQ8AllgAVtAAV6gB2/oAaWUAKfYAolEATmgBabYASmIAeSYBg6kAVusAfkwAZVkAdEIAo6MAYmkAajMAuecAagkBTdQBqN0AWRkBeAoBV5YAc38AkScArFwAkRkAYlgAqXABgOYAhlABXSUBIPQAVJIBiCAAdRIBXFEAhTUAVk4BpjsBY+sApMsBa54A';
+    this.setCanvas = (el) => this.attach('hero', el, { hold: false });
+    this.setIntroCanvas = (el) => this.attach('intro', el, { hold: true, big: true, axiom: true });
+    this.setRoot = (el) => { this.root = el; };
+    this.skipIntro = () => this.endIntro();
+    this.replayIntro = () => { if (this.reduce) return; clearTimeout(this.introTimer); if (this.fields.intro) { this.fields.intro.stop(); this.fields.intro = null; } this.setState({ intro: false }); setTimeout(() => { this.setState({ intro: true }); this.introTimer = setTimeout(() => this.endIntro(), 5000); }, 60); };
+  }
+  componentDidMount() {
+    if (this.state.intro) this.introTimer = setTimeout(() => this.endIntro(), 5000);
+    if (this.state.cd === 'count') this.cdTick = setInterval(() => { if (this.state.cd !== 'count') return; const now = Date.now(); if (this.state.cd === 'count' && now >= this.LAUNCH && (this.props.countdown ?? 'Auto') === 'Auto') this.startReveal(); else this.setState({ now }); }, 250);
+    const root = this.root || document;
+    if (!this.reduce && 'IntersectionObserver' in window) {
+      if (this.root) this.root.classList.add('js-reveal');
+      this.io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); this.io.unobserve(e.target); } }), { threshold: 0.12 });
+      root.querySelectorAll('.reveal').forEach(el => this.io.observe(el));
+      this.revealTimer = setTimeout(() => root.querySelectorAll('.reveal').forEach(e => e.classList.add('in')), 2500);
+    }
+    this.onMove = (e) => { const t = e.target.closest && e.target.closest('.tile'); if (!t) return; const r = t.getBoundingClientRect(); t.style.setProperty('--mx', (e.clientX - r.left) + 'px'); t.style.setProperty('--my', (e.clientY - r.top) + 'px'); };
+    document.addEventListener('pointermove', this.onMove, { passive: true });
+  }
+  componentWillUnmount() {
+    clearTimeout(this.introTimer); clearTimeout(this.revealTimer); if (this.io) this.io.disconnect();
+    document.removeEventListener('pointermove', this.onMove);
+    clearInterval(this.cdTick); (this.cdTimers || []).forEach(clearTimeout); if (this.cdEngine) this.cdEngine.stop();
+    Object.keys(this.fields).forEach(k => this.fields[k] && this.fields[k].stop());
+  }
+  endIntro() {
+    clearTimeout(this.introTimer);
+    if (this.fields.intro) { this.fields.intro.stop(); this.fields.intro = null; }
+    try { sessionStorage.setItem('arai-intro', '1'); } catch (e) {}
+    if (this.state.intro) this.setState({ intro: false });
+  }
+  attach(key, el, opts) {
+    const cur = this.fields[key];
+    if (cur && cur.el === el) return;
+    if (cur) { cur.stop(); this.fields[key] = null; }
+    if (el) this.fields[key] = this.field(el, opts);
+  }
+  field(c, opts) {
+    const ctx = c.getContext('2d'), reduce = this.reduce;
+    let pts = [], W = 0, H = 0, raf = 0, t = 0, mouse = { x: -9999, y: -9999 }, alive = true;
+    const t0 = performance.now();
+    const build = () => {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = c.clientWidth, h = c.clientHeight; if (!w || !h) return;
+      c.width = w * dpr; c.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const off = document.createElement('canvas'); off.width = w; off.height = h;
+      const o = off.getContext('2d'); const fs = opts.big ? Math.min(w / 3.4, h / 2.6, 220) : Math.min(w / 3.2, 150);
+      o.fillStyle = '#fff'; o.textAlign = 'center'; o.textBaseline = 'middle';
+      o.font = `700 ${fs}px "Plus Jakarta Sans", sans-serif`; o.fillText('AR.Ai', w / 2, h / 2 - (opts.big ? 0 : 10));
+      const data = o.getImageData(0, 0, w, h).data; const step = opts.big ? 4 : (w < 500 ? 4 : 5); pts = [];
+      for (let y = 0; y < h; y += step) for (let x = 0; x < w; x += step) {
+        if (data[(y * w + x) * 4 + 3] > 128) {
+          const ang = Math.random() * 6.283, rad = Math.max(w, h) * (0.6 + Math.random() * 0.4);
+          pts.push({ tx: x + (Math.random() - 0.5) * 2.4, ty: y + (Math.random() - 0.5) * 2.4, x: opts.big ? w / 2 + Math.cos(ang) * rad : Math.random() * w, y: opts.big ? h / 2 + Math.sin(ang) * rad : Math.random() * h, vx: 0, vy: 0, s: Math.random() * 1.4 + 0.6, hot: Math.random() < 0.12 });
+        }
+      }
+      for (let i = 0; i < (opts.big ? 160 : 90); i++) pts.push({ tx: null, x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - .5) * .3, vy: (Math.random() - .5) * .3, s: Math.random() * 1.2 + .3, hot: false });
+      if (opts.axiom) {
+        if (!this.axiomXY) { const bin = atob(this.axiomPts); const a = []; for (let i = 0; i + 2 < bin.length; i += 3) a.push([bin.charCodeAt(i) / 255, bin.charCodeAt(i + 1) / 254, bin.charCodeAt(i + 2)]); this.axiomXY = a; }
+        const AR = 1.268; let bh = Math.min(h * 0.8, 640), bw = bh * AR; if (bw > w * 0.94) { bw = w * 0.94; bh = bw / AR; }
+        const bx = w / 2 - bw / 2, by = h / 2 - bh * 0.5;
+        const xy = this.axiomXY.slice(); for (let i = xy.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; const tmp = xy[i]; xy[i] = xy[j]; xy[j] = tmp; }
+        const tp = pts.filter(p => p.tx !== null);
+        tp.forEach((p, i) => { const q = xy[i % xy.length]; p.hx = bx + q[0] * bw + (Math.random() - 0.5) * 2; p.hy = by + q[1] * bh + (Math.random() - 0.5) * 2; p.hb = q[2] === 1; });
+        this.headInfo = { cx: w / 2, cy: by + bh * 0.4, rx: bw * 0.27, ry: bh * 0.42 };
+      }
+      W = w; H = h;
+      if (reduce) { pts.forEach(p => { if (p.tx !== null) { p.x = p.tx; p.y = p.ty; } }); draw(); }
+    };
+    const draw = () => {
+      if (!alive) return;
+      if (!c.isConnected) { alive = false; return; }
+      if (!opts.big && this.state.intro) { raf = requestAnimationFrame(draw); return; }
+      t += 0.016; if (!W) { build(); raf = requestAnimationFrame(draw); return; }
+      ctx.globalCompositeOperation = 'destination-out'; ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.fillRect(0, 0, W, H);
+      ctx.globalCompositeOperation = 'lighter';
+      const pull = opts.big ? 0.03 : 0.045;
+      const el = (performance.now() - t0) / 1000, onHead = opts.axiom && el < 2.3;
+      if (opts.axiom && el < 2.6 && this.headInfo) {
+        const { cx, cy, rx, ry } = this.headInfo, think = el > 1.4;
+        ctx.globalCompositeOperation = 'lighter'; ctx.lineWidth = 1.6;
+        for (let k = 0; k < 2; k++) {
+          ctx.strokeStyle = think ? `rgba(95,225,255,${0.22 - k * 0.08})` : `rgba(255,154,92,${0.22 - k * 0.08})`;
+          ctx.beginPath();
+          for (let a2 = 0; a2 <= 6.3; a2 += 0.06) {
+            const wv = 1 + (Math.sin(a2 * 5 + t * (4 + k)) * 0.05) + k * 0.12;
+            const x = cx + Math.cos(a2) * rx * wv, y = cy + Math.sin(a2) * ry * wv;
+            if (a2 === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+          }
+          ctx.stroke();
+        }
+      }
+      for (const p of pts) {
+        if (p.tx !== null && !reduce) {
+          const gx = onHead && p.hx !== undefined ? p.hx : p.tx, gy = onHead && p.hy !== undefined ? p.hy : p.ty;
+          p.vx += (gx + Math.sin(t * 2 + p.tx * 0.05) * 0.6 - p.x) * pull; p.vy += (gy + Math.cos(t * 1.7 + p.ty * 0.05) * 0.6 - p.y) * pull;
+          const dx = p.x - mouse.x, dy = p.y - mouse.y, d2 = dx * dx + dy * dy;
+          if (d2 < 6400) { const f = (6400 - d2) / 6400 * 6; const d = Math.sqrt(d2) || 1; p.vx += dx / d * f; p.vy += dy / d * f; }
+          p.vx *= 0.82; p.vy *= 0.82; p.x += p.vx; p.y += p.vy;
+        } else if (p.tx === null && !reduce) {
+          p.x += p.vx; p.y += p.vy; if (p.x < 0) p.x = W; if (p.x > W) p.x = 0; if (p.y < 0) p.y = H; if (p.y > H) p.y = 0;
+        }
+        const sp = Math.min(Math.hypot(p.vx, p.vy) / 6, 1);
+        const a = p.tx === null ? 0.35 : 0.75 + sp * 0.25;
+        ctx.fillStyle = p.hot ? `rgba(95,225,255,${a})` : (p.tx === null ? `rgba(155,123,255,${a})` : (onHead ? (p.hb ? `rgba(255,248,240,${a})` : `rgba(${214 + sp * 40 | 0},${196 + sp * 20 | 0},${190 - sp * 70 | 0},${a * 0.85})`) : `rgba(255,${154 + sp * 60 | 0},${92 + sp * 50 | 0},${a})`));
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.s + sp * 1.2 + (onHead && p.hb ? 0.6 : 0), 0, 6.283); ctx.fill();
+      }
+      if (!reduce) raf = requestAnimationFrame(draw);
+    };
+    const ro = new ResizeObserver(() => build()); ro.observe(c);
+    const ac = new AbortController();
+    c.addEventListener('pointermove', (e) => { const r = c.getBoundingClientRect(); mouse = { x: e.clientX - r.left, y: e.clientY - r.top }; }, { signal: ac.signal });
+    c.addEventListener('pointerleave', () => { mouse = { x: -9999, y: -9999 }; }, { signal: ac.signal });
+    const go = () => { build(); if (!reduce) { cancelAnimationFrame(raf); raf = requestAnimationFrame(draw); } };
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (alive) go(); }); else go();
+    return { el: c, stop: () => { alive = false; cancelAnimationFrame(raf); ro.disconnect(); ac.abort(); } };
+  }
+
+  startReveal() {
+    (this.cdTimers || []).forEach(clearTimeout);
+    try { sessionStorage.setItem('arai-intro', '1'); } catch (e) {}
+    if (this.reduce) { this.setState({ cd: 'live' }); this.cdTimers = [setTimeout(() => this.setState({ cd: null }), 2500)]; return; }
+    this.cdRevealAt = performance.now();
+    this.setState({ cd: 'reveal' });
+    this.cdTimers = [setTimeout(() => this.setState({ cd: 'live' }), 4300), setTimeout(() => this.setState({ cd: 'out' }), 7200),
+      setTimeout(() => { const always = (this.props.countdown ?? 'Auto') === 'Always'; this.setState({ cd: always ? 'count' : null }); }, 8200)];
+  }
+  cdParts() {
+    const ms = Math.max(0, this.LAUNCH - this.state.now), sec = Math.floor(ms / 1000);
+    const d = Math.floor(sec / 86400), h = Math.floor(sec / 3600) % 24, m = Math.floor(sec / 60) % 60, sx = sec % 60, p2 = (n) => String(n).padStart(2, '0');
+    if (d > 0) return { text: p2(d) + ':' + p2(h) + ':' + p2(m), labels: ['DAYS', 'HRS', 'MIN'], sec, sx, d, h, m };
+    return { text: p2(h) + ':' + p2(m) + ':' + p2(sx), labels: ['HRS', 'MIN', 'SEC'], sec, sx, d, h, m };
+  }
+  countField(c) {
+    const ctx = c.getContext('2d');
+    let W = 0, H = 0, fs = 120, raf = 0, alive = true, pts = [], curText = '', mouse = { x: -9999, y: -9999 }, waves = [], head = null, logo = null, t = 0;
+    const sample = (txt, font, size, cy, step) => { const o = document.createElement('canvas'); o.width = W; o.height = H; const g = o.getContext('2d');
+      g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = font; g.fillText(txt, W / 2, cy);
+      const data = g.getImageData(0, 0, W, H).data, out = []; for (let y = 0; y < H; y += step) for (let x = 0; x < W; x += step) if (data[(y * W + x) * 4 + 3] > 128) out.push([x, y]); return out; };
+    const assign = (targets, key) => { const n = targets.length; if (!n) return;
+      while (pts.length < n) { const a = Math.random() * 6.283, r = Math.max(W, H) * 0.7; pts.push({ x: W / 2 + Math.cos(a) * r, y: H / 2 + Math.sin(a) * r, vx: 0, vy: 0, s: Math.random() * 1.3 + 0.6, hot: Math.random() < 0.1, ph: Math.random() * 6.283 }); }
+      pts.forEach((p, i) => { const q = targets[i % n]; p[key + 'x'] = q[0] + (Math.random() - 0.5) * 1.6; p[key + 'y'] = q[1] + (Math.random() - 0.5) * 1.6; p[key + 'b'] = q[2] === 1; }); };
+    const build = () => { const dpr = Math.min(window.devicePixelRatio || 1, 2); const w = c.clientWidth, h = c.clientHeight; if (!w || !h) return;
+      c.width = w * dpr; c.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); W = w; H = h;
+      fs = Math.min(w / 5.4, h / 3.2, 210); this.cdGeo = { top: Math.round(h * 0.46 + fs * 0.62) + 'px', width: Math.round(fs * 3.6 + 44) + 'px' };
+      curText = ''; const AR = 1.268; let bh = Math.min(h * 0.62, 560), bw = bh * AR; if (bw > w * 0.9) { bw = w * 0.9; bh = bw / AR; }
+      if (!this.axiomXY) { const bin = atob(this.axiomPts); const xa = []; for (let i = 0; i + 2 < bin.length; i += 3) xa.push([bin.charCodeAt(i) / 255, bin.charCodeAt(i + 1) / 254, bin.charCodeAt(i + 2)]); this.axiomXY = xa; }
+      const bx = w / 2 - bw / 2, by = h * 0.46 - bh * 0.52; head = this.axiomXY.map(q => [bx + q[0] * bw, by + q[1] * bh, q[2]]);
+      for (let i = head.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; const tmp = head[i]; head[i] = head[j]; head[j] = tmp; }
+      const lf = Math.min(w / 3.4, h / 2.8, 230); logo = sample('AR.Ai', '700 ' + lf + 'px "Plus Jakarta Sans", sans-serif', lf, h * 0.46, w < 600 ? 3 : 4);
+      for (let i = logo.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; const tmp = logo[i]; logo[i] = logo[j]; logo[j] = tmp; } };
+    const draw = () => { if (!alive) return; raf = requestAnimationFrame(draw); if (!c.isConnected) return; if (!W) { build(); return; }
+      t += 0.016; const phase = this.state.cd, parts = this.cdParts(), final10 = phase === 'count' && parts.sec <= 10 && parts.d === 0 && parts.h === 0 && parts.m === 0;
+      if (phase === 'count' && parts.text !== curText) { curText = parts.text; const step = W < 600 ? 3 : 4; let tg = sample(parts.text, '700 ' + fs + 'px "JetBrains Mono", monospace', fs, H * 0.46, step);
+        tg.sort((a, b) => a[0] - b[0] || a[1] - b[1]); assign(tg, 't'); pts.forEach((p, i) => { p.on = i < tg.length; }); }
+      const rel = phase === 'reveal' || phase === 'live' || phase === 'out' ? (performance.now() - (this.cdRevealAt || 0)) / 1000 : -1;
+      if (rel >= 0 && !this.cdAssigned) { this.cdAssigned = true; assign(head, 'h'); assign(logo, 'l'); waves.push({ x: W / 2, y: H * 0.46, r: 0, a: 1, c: '255,154,92' }); }
+      if (rel < 0) this.cdAssigned = false;
+      ctx.globalCompositeOperation = 'destination-out'; ctx.fillStyle = 'rgba(0,0,0,' + (rel >= 0 && rel < 0.9 ? 0.16 : 0.32) + ')'; ctx.fillRect(0, 0, W, H); ctx.globalCompositeOperation = 'lighter';
+      // waves
+      waves.forEach(wv => { wv.r += 9; wv.a *= 0.965; ctx.strokeStyle = 'rgba(' + wv.c + ',' + wv.a.toFixed(3) + ')'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(wv.x, wv.y, wv.r, 0, 6.283); ctx.stroke(); });
+      waves = waves.filter(wv => wv.a > 0.02 && wv.r < Math.max(W, H) * 1.2);
+      if (rel >= 2.7 && !this.cdBoom) { this.cdBoom = true; waves.push({ x: W / 2, y: H * 0.46, r: 10, a: 1, c: '95,225,255' }, { x: W / 2, y: H * 0.46, r: 0, a: 0.8, c: '155,123,255' }); }
+      if (rel < 0) this.cdBoom = false;
+      const cx = W / 2, cy = H * 0.46, beat = final10 ? (1 + Math.sin(t * 12) * 0.5) : 0;
+      for (const p of pts) { let gx, gy, k = 0.05, col, a = 0.85;
+        if (rel < 0) { if (!p.on) { gx = cx + Math.cos(p.ph + t * 0.6) * (W * 0.42); gy = cy + Math.sin(p.ph + t * 0.6) * (H * 0.4); k = 0.004; a = 0.25; } else { gx = p.tx + Math.sin(t * 2 + p.ph) * 0.5; gy = p.ty + Math.cos(t * 1.7 + p.ph) * 0.5; } col = final10 ? '95,225,255' : (p.hot ? '95,225,255' : '255,' + (160 + (p.ph * 10 | 0) % 60) + ',' + (100 + (p.ph * 7 | 0) % 50)); }
+        else if (rel < 0.9) { const ang = Math.atan2(p.y - cy, p.x - cx) + 0.35, rr = Math.hypot(p.x - cx, p.y - cy) * 0.86; gx = cx + Math.cos(ang) * rr; gy = cy + Math.sin(ang) * rr; k = 0.2; col = '155,123,255'; }
+        else if (rel < 2.7) { gx = p.hx; gy = p.hy; k = 0.06; col = p.hb ? '255,248,240' : (rel > 1.9 ? '95,225,255' : '214,196,190'); a = p.hb ? 1 : 0.8; }
+        else { gx = p.lx; gy = p.ly; k = 0.07; col = p.hot ? '95,225,255' : '255,' + (154 + (p.ph * 9 | 0) % 70) + ',92'; }
+        p.vx += (gx - p.x) * k; p.vy += (gy - p.y) * k;
+        const dx = p.x - mouse.x, dy = p.y - mouse.y, d2 = dx * dx + dy * dy; if (d2 < 9000) { const f = (9000 - d2) / 9000 * 7, d = Math.sqrt(d2) || 1; p.vx += dx / d * f; p.vy += dy / d * f; }
+        waves.forEach(wv => { const dd = Math.hypot(p.x - wv.x, p.y - wv.y); if (Math.abs(dd - wv.r) < 14) { p.vx += (p.x - wv.x) / (dd || 1) * 5 * wv.a; p.vy += (p.y - wv.y) / (dd || 1) * 5 * wv.a; } });
+        p.vx *= 0.8; p.vy *= 0.8; p.x += p.vx; p.y += p.vy;
+        const sp = Math.min(Math.hypot(p.vx, p.vy) / 6, 1); ctx.fillStyle = 'rgba(' + col + ',' + Math.min(1, a + sp * 0.2) + ')';
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.s + sp * 1.3 + beat * 0.5, 0, 6.283); ctx.fill(); }
+    };
+    const ro = new ResizeObserver(() => { build(); this.forceUpdate(); }); ro.observe(c);
+    const ac = new AbortController();
+    c.addEventListener('pointermove', (e) => { const r = c.getBoundingClientRect(); mouse = { x: e.clientX - r.left, y: e.clientY - r.top }; }, { signal: ac.signal });
+    c.addEventListener('pointerleave', () => { mouse = { x: -9999, y: -9999 }; }, { signal: ac.signal });
+    const go = () => { build(); cancelAnimationFrame(raf); raf = requestAnimationFrame(draw); this.forceUpdate(); };
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (alive) go(); }); else go();
+    return { stop: () => { alive = false; cancelAnimationFrame(raf); ro.disconnect(); ac.abort(); },
+      pulse: (x, y) => { const r = c.getBoundingClientRect(); waves.push({ x: x - r.left, y: y - r.top, r: 0, a: 0.9, c: '95,225,255' }); } };
+  }
+  renderVals() {
+    const cd = this.state.cd, mode = this.props.countdown ?? 'Auto', parts = this.cdParts(), geo = this.cdGeo || { top: '62%', width: '600px' };
+    let local = '';
+    try { local = 'That is ' + new Date(this.LAUNCH).toLocaleString(undefined, { weekday: 'long', hour: 'numeric', minute: '2-digit' }) + ' where you are.'; } catch (e) {}
+    const counting = cd === 'count';
+    const cdVals = { cdOn: !!cd && mode !== 'Off', cdClass: cd === 'out' ? 'cd out' : 'cd', setCdCanvas: this.setCdCanvas, cdPulse: this.cdPulse, cdPlayReveal: this.cdPlayReveal,
+      cdPreview: mode === 'Always', cdCountingUi: counting, cdShowLabels: counting && !this.reduce, cdStatic: counting && this.reduce, cdText: parts.text, cdLive: cd === 'live' || cd === 'out',
+      cdL1: parts.labels[0], cdL2: parts.labels[1], cdL3: parts.labels[2], cdLblTop: geo.top, cdLblWidth: geo.width, cdLocal: local,
+      cdRingOffset: String(Math.round(1721.6 * (1 - (counting ? (60 - parts.sx) / 60 : 1)) * 10) / 10), cdRingColor: counting && parts.sec <= 10 && parts.d === 0 && parts.h === 0 && parts.m === 0 ? '#FF9A5C' : '#5FE1FF',
+      cdPhaseLabel: counting ? (parts.sec <= 10 && parts.d === 0 && parts.h === 0 && parts.m === 0 ? 'FINAL SECONDS' : 'T-MINUS ' + parts.text) : (cd === 'reveal' ? 'ASSEMBLING' : 'LIVE'),
+      cdSr: counting ? 'Axiom Retail launches in ' + (parts.d ? parts.d + ' days ' : '') + parts.h + ' hours and ' + parts.m + ' minutes.' : 'Axiom Retail is live.' };
+    const SEQ = [['10 PAGES ASSEMBLED', 1e9], ['4 PRODUCTS PRICED', 300], ['6 INTERACTIVE DEMOS ONLINE', 240], ['AXIOM-01 OFFLINE AI READY', 180], ['VISION + LOSS PREVENTION READY', 120], ['PILOT PLACES OPEN (3)', 60], ['SECURE CONNECTION (HTTPS)', 10], ['GO LIVE 12:04 AM NZDT', 0]];
+    const leftMin = parts.sec / 60, live = cd && cd !== 'count';
+    const cdSeq = SEQ.map(([tx, th], i) => { let https = false; try { https = window.location.protocol === 'https:'; } catch (e) {}
+      const done = i === 6 ? https : (live || (i < 7 && leftMin <= th)); const next = !done && (i === 0 || live || leftMin <= SEQ[i - 1][1]);
+      return { t: tx, icon: done ? '✓' : (next ? '▸' : '·'), c: done ? '#5FE1FF' : (next ? '#FFB27A' : '#4A5868') }; });
+    cdVals.cdSeq = cdSeq; cdVals.cdSeqDone = String(cdSeq.filter(q => q.icon === '✓').length);
+    return { ...cdVals, accent: this.props.accent ?? '#FF9A5C', intro: this.state.intro, setCanvas: this.setCanvas, setIntroCanvas: this.setIntroCanvas, setRoot: this.setRoot, skipIntro: this.skipIntro, replayIntro: this.replayIntro };
+  }
+}
+</script>
+<noscript><p style="font-family:sans-serif;color:#EEF4FA;background:#05080E;padding:24px">Axiom Retail needs JavaScript for this page. Call +64 22 544 4799 or email hello@axiomretail.co.nz.</p></noscript><script src="rt/preact.js"></script><script src="rt/dcrt.js"></script></body>
+</html>
