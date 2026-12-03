@@ -80,7 +80,7 @@ h1,h2,h3{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
 <g class="ring r3"><circle cx="300" cy="300" r="296" fill="none" stroke="#FF9A5C" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="120 400"></circle></g>
 </svg>
 <div class="hudl" style="left: 22px; top: 20px; line-height: 2">AR.Ai · LAUNCH SEQUENCE<br><b>{{cdPhaseLabel}}</b></div>
-<div class="hudl r" style="right: 22px; top: 20px; line-height: 2; text-align: right">GO LIVE <b>12:04 AM NZDT</b><br>FRI <b>04.12.2026</b> · AUCKLAND</div>
+<div class="hudl r" style="right: 22px; top: 20px; line-height: 2; text-align: right">GO LIVE <b>12:04 PM NZDT</b><br>FRI <b>04.12.2026</b> · AUCKLAND</div>
 <sc-if value="{{cdShowLabels}}" hint-placeholder-val="{{ true }}">
 <div class="lbls" style="top: {{cdLblTop}}; width: {{cdLblWidth}}"><span>{{cdL1}}</span><span>{{cdL2}}</span><span>{{cdL3}}</span></div>
 </sc-if>
@@ -92,7 +92,7 @@ h1,h2,h3{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
 <p class="sr" aria-live="polite">{{cdSr}}</p>
 <sc-if value="{{cdCountingUi}}" hint-placeholder-val="{{ true }}">
 <div class="cdcta">
-<p style="margin: 0; font-size: 16px; color: #B4C0CE">Axiom Retail goes live at <strong style="color: #EEF4FA">12:04 am on Friday 4 December</strong> (New Zealand time). {{cdLocal}}</p>
+<p style="margin: 0; font-size: 16px; color: #B4C0CE">Axiom Retail goes live at <strong style="color: #EEF4FA">12:04 pm on Friday 4 December</strong> (New Zealand time). {{cdLocal}}</p>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center"><a href="contact.html">Get in touch early</a><sc-if value="{{cdPreview}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{cdPlayReveal}}">Preview the launch reveal</button></sc-if></div>
 <span style="font: 700 10px 'JetBrains Mono', monospace; letter-spacing: 0.2em; color: #8A98AB">MOVE TO DISTURB · TAP FOR A PULSE</span>
 </div>
@@ -263,7 +263,7 @@ class Component extends DCLogic {
     try { seen = sessionStorage.getItem('arai-intro') === '1'; } catch (e) {}
     try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
     this.reduce = reduce;
-    this.LAUNCH = Date.UTC(2026, 11, 3, 11, 4, 0); // 12:04 am NZDT, Fri 4 Dec 2026
+    this.LAUNCH = Date.UTC(2026, 11, 3, 23, 4, 0); // 12:04 pm NZDT, Fri 4 Dec 2026
     const mode = props.countdown ?? 'Auto';
     const pre = mode === 'Always' || (mode === 'Auto' && Date.now() < this.LAUNCH);
     this.state = { intro: !seen && !reduce && !pre, cd: pre ? 'count' : null, now: Date.now(), pulse: 0 };
@@ -469,7 +469,7 @@ class Component extends DCLogic {
       cdRingOffset: String(Math.round(1721.6 * (1 - (counting ? (60 - parts.sx) / 60 : 1)) * 10) / 10), cdRingColor: counting && parts.sec <= 10 && parts.d === 0 && parts.h === 0 && parts.m === 0 ? '#FF9A5C' : '#5FE1FF',
       cdPhaseLabel: counting ? (parts.sec <= 10 && parts.d === 0 && parts.h === 0 && parts.m === 0 ? 'FINAL SECONDS' : 'T-MINUS ' + parts.text) : (cd === 'reveal' ? 'ASSEMBLING' : 'LIVE'),
       cdSr: counting ? 'Axiom Retail launches in ' + (parts.d ? parts.d + ' days ' : '') + parts.h + ' hours and ' + parts.m + ' minutes.' : 'Axiom Retail is live.' };
-    const SEQ = [['10 PAGES ASSEMBLED', 1e9], ['4 PRODUCTS PRICED', 300], ['6 INTERACTIVE DEMOS ONLINE', 240], ['AXIOM-01 OFFLINE AI READY', 180], ['VISION + LOSS PREVENTION READY', 120], ['PILOT PLACES OPEN (3)', 60], ['SECURE CONNECTION (HTTPS)', 10], ['GO LIVE 12:04 AM NZDT', 0]];
+    const SEQ = [['10 PAGES ASSEMBLED', 1e9], ['4 PRODUCTS PRICED', 300], ['6 INTERACTIVE DEMOS ONLINE', 240], ['AXIOM-01 OFFLINE AI READY', 180], ['VISION + LOSS PREVENTION READY', 120], ['PILOT PLACES OPEN (3)', 60], ['SECURE CONNECTION (HTTPS)', 10], ['GO LIVE 12:04 PM NZDT', 0]];
     const leftMin = parts.sec / 60, live = cd && cd !== 'count';
     const cdSeq = SEQ.map(([tx, th], i) => { let https = false; try { https = window.location.protocol === 'https:'; } catch (e) {}
       const done = i === 6 ? https : (live || (i < 7 && leftMin <= th)); const next = !done && (i === 0 || live || leftMin <= SEQ[i - 1][1]);
